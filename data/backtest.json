@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:12:35.637Z",
+  "generatedAt": "2026-12-16T06:02:00.055Z",
   "requestedSessions": 100,
   "requestedUniverse": 51,
   "actualUniverse": 50,
@@ -76,48 +76,35 @@
       "name": "NIFTY",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 66,
+        "signals": 67,
         "wins": 42,
-        "losses": 24,
-        "winRate": 63.63636363636363,
-        "avgReturn": 0.4044049208142368,
-        "profitFactor": 2.8613266905433044,
-        "maxDrawdown": 6.089805350043211
+        "losses": 25,
+        "winRate": 62.68656716417911,
+        "avgReturn": -1.0890828823513115,
+        "profitFactor": 0.35991880671891907,
+        "maxDrawdown": 100
       },
       "horizon3": {
-        "signals": 64,
+        "signals": 65,
         "wins": 44,
-        "losses": 20,
-        "winRate": 68.75,
-        "avgReturn": 0.8639448797127176,
-        "profitFactor": 4.27815686294801,
-        "maxDrawdown": 9.625413100545057
+        "losses": 21,
+        "winRate": 67.6923076923077,
+        "avgReturn": -0.6768207932272607,
+        "profitFactor": 0.6235603338020365,
+        "maxDrawdown": 100
       },
       "horizon5": {
-        "signals": 62,
-        "wins": 47,
-        "losses": 15,
-        "winRate": 75.80645161290323,
-        "avgReturn": 1.2459479056496345,
-        "profitFactor": 5.151009728542892,
-        "maxDrawdown": 12.904382011653933
+        "signals": 63,
+        "wins": 46,
+        "losses": 17,
+        "winRate": 73.01587301587301,
+        "avgReturn": -0.3715910179362067,
+        "profitFactor": 0.8036201702136565,
+        "maxDrawdown": 100
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 92.93312398738124,
-          "entry": 25206.150390625,
-          "exit": 25387.400390625,
-          "horizon": 1,
-          "returnPct": 0.7190705331481917,
-          "favorablePct": 1.1711396392358076,
-          "adversePct": -0.13508917753131122,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -358,11 +345,24 @@
           "score": 6,
           "rsi": 51.97421541997293,
           "entry": 25989.150390625,
-          "exit": 25900.599609375,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.3407221087225021,
-          "favorablePct": 0.23490120764786404,
-          "adversePct": -0.7351174562401863,
+          "returnPct": -100,
+          "favorablePct": 0.2202842306867181,
+          "adversePct": -100,
+          "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 61.06870909708356,
+          "entry": 0,
+          "exit": 25782.44921875,
+          "horizon": 1,
+          "returnPct": null,
+          "favorablePct": 0,
+          "adversePct": 0,
           "win": false
         }
       ],
@@ -372,48 +372,35 @@
       "name": "BANKNIFTY",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 68,
-        "wins": 36,
-        "losses": 32,
-        "winRate": 52.94117647058824,
-        "avgReturn": 0.296528467133961,
-        "profitFactor": 1.9669586827023908,
-        "maxDrawdown": 5.34170411282963
+        "wins": 35,
+        "losses": 33,
+        "winRate": 51.470588235294116,
+        "avgReturn": -1.164384465676744,
+        "profitFactor": 0.34011959178162493,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 66,
         "wins": 37,
         "losses": 29,
         "winRate": 56.060606060606055,
-        "avgReturn": 0.5291319835325927,
-        "profitFactor": 2.162867525184884,
-        "maxDrawdown": 16.149392858391966
+        "avgReturn": -0.9771399190214497,
+        "profitFactor": 0.5017884879541742,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 64,
-        "wins": 37,
-        "losses": 27,
-        "winRate": 57.8125,
-        "avgReturn": 0.5438386476316822,
-        "profitFactor": 1.7682910536444558,
-        "maxDrawdown": 30.328641501424052
+        "wins": 36,
+        "losses": 28,
+        "winRate": 56.25,
+        "avgReturn": -1.0445906103354852,
+        "profitFactor": 0.5426093679902765,
+        "maxDrawdown": 100
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 87.71431965355987,
-          "entry": 61225.6484375,
-          "exit": 62273.25,
-          "horizon": 1,
-          "returnPct": 1.7110501713500037,
-          "favorablePct": 1.9869953398564233,
-          "adversePct": -0.020333339160483188,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -654,11 +641,24 @@
           "score": 6,
           "rsi": 49.563978574955584,
           "entry": 64640.44921875,
-          "exit": 64081.75,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.8643182798116156,
-          "favorablePct": 0.31404484723338566,
-          "adversePct": -1.1463410433494636,
+          "returnPct": -100,
+          "favorablePct": 0.06521047464778107,
+          "adversePct": -100,
+          "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 61.96365461535675,
+          "entry": 0,
+          "exit": 63454.25,
+          "horizon": 1,
+          "returnPct": null,
+          "favorablePct": 0,
+          "adversePct": 0,
           "win": false
         }
       ],
@@ -668,48 +668,35 @@
       "name": "RELIANCE",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 62,
-        "wins": 33,
-        "losses": 29,
-        "winRate": 53.2258064516129,
-        "avgReturn": -0.05967327275045327,
-        "profitFactor": 0.9312090631030786,
-        "maxDrawdown": 22.4801151059691
+        "wins": 34,
+        "losses": 28,
+        "winRate": 54.83870967741935,
+        "avgReturn": 0.009024610479085813,
+        "profitFactor": 1.0108308721043942,
+        "maxDrawdown": 22.48011510596909
       },
       "horizon3": {
         "signals": 61,
-        "wins": 33,
-        "losses": 28,
-        "winRate": 54.09836065573771,
-        "avgReturn": -0.2524133376335271,
-        "profitFactor": 0.8234208619096731,
-        "maxDrawdown": 39.365364203624495
+        "wins": 34,
+        "losses": 27,
+        "winRate": 55.73770491803278,
+        "avgReturn": -0.1911899320832829,
+        "profitFactor": 0.862271613885204,
+        "maxDrawdown": 39.3653642036245
       },
       "horizon5": {
         "signals": 59,
         "wins": 32,
         "losses": 27,
         "winRate": 54.23728813559322,
-        "avgReturn": -0.2929253728192394,
-        "profitFactor": 0.8152705771810914,
-        "maxDrawdown": 41.886495537767466
+        "avgReturn": -0.21156426002452974,
+        "profitFactor": 0.8665798620744336,
+        "maxDrawdown": 41.886495537767445
       },
       "last20Signals": [
-        {
-          "date": "2026-11-06",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 68.4962367024877,
-          "entry": 1295,
-          "exit": 1324.4000244140625,
-          "horizon": 1,
-          "returnPct": 2.270272155526065,
-          "favorablePct": 2.718142947635127,
-          "adversePct": 0,
-          "win": true
-        },
         {
           "date": "2026-11-09",
           "direction": "BULLISH",
@@ -956,6 +943,19 @@
           "favorablePct": 0.3940110323088941,
           "adversePct": -1.5532011409579605,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -4,
+          "rsi": 31.6019451170514,
+          "entry": 1285.5999755859375,
+          "exit": 1258.699951171875,
+          "horizon": 1,
+          "returnPct": 2.1371276283134844,
+          "favorablePct": 2.44640613392364,
+          "adversePct": -0.3333629542396799,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -964,48 +964,35 @@
       "name": "HDFCBANK",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 66,
-        "wins": 37,
-        "losses": 29,
-        "winRate": 56.060606060606055,
-        "avgReturn": 0.23409986312468226,
-        "profitFactor": 1.363820201538129,
-        "maxDrawdown": 21.997114191501158
+        "wins": 36,
+        "losses": 30,
+        "winRate": 54.54545454545454,
+        "avgReturn": 0.18786365921054468,
+        "profitFactor": 1.287491436961326,
+        "maxDrawdown": 21.997114191501186
       },
       "horizon3": {
         "signals": 64,
         "wins": 36,
         "losses": 28,
         "winRate": 56.25,
-        "avgReturn": 0.17346579849319527,
-        "profitFactor": 1.1567524678492336,
-        "maxDrawdown": 43.143529588662986
+        "avgReturn": 0.17429075645934433,
+        "profitFactor": 1.1574979415863567,
+        "maxDrawdown": 43.143529588663
       },
       "horizon5": {
         "signals": 62,
         "wins": 34,
         "losses": 28,
         "winRate": 54.83870967741935,
-        "avgReturn": -0.1996427865928904,
-        "profitFactor": 0.8848071303836741,
+        "avgReturn": -0.2590942201865576,
+        "profitFactor": 0.8505039564231535,
         "maxDrawdown": 62.58592797885571
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 85.4140303939646,
-          "entry": 804,
-          "exit": 814.9500122070312,
-          "horizon": 1,
-          "returnPct": 1.3619418167949426,
-          "favorablePct": 2.1144278606965106,
-          "adversePct": -0.19900193854943682,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -1252,6 +1239,19 @@
           "favorablePct": 1.343548129210137,
           "adversePct": -1.0862729555316086,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 71.53615115394604,
+          "entry": 878,
+          "exit": 872.2000122070312,
+          "horizon": 1,
+          "returnPct": -0.6605908648028236,
+          "favorablePct": 0.9453289058050984,
+          "adversePct": -1.0876979263062303,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -1260,48 +1260,35 @@
       "name": "ICICIBANK",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 64,
+        "signals": 65,
         "wins": 40,
-        "losses": 24,
-        "winRate": 62.5,
-        "avgReturn": 0.4592191171747162,
-        "profitFactor": 2.0411519819675736,
+        "losses": 25,
+        "winRate": 61.53846153846154,
+        "avgReturn": 0.4254804752214744,
+        "profitFactor": 1.92303853823574,
         "maxDrawdown": 9.5541700331205
       },
       "horizon3": {
-        "signals": 62,
+        "signals": 63,
         "wins": 41,
-        "losses": 21,
-        "winRate": 66.12903225806451,
-        "avgReturn": 1.0429609877477737,
-        "profitFactor": 2.860061156247024,
+        "losses": 22,
+        "winRate": 65.07936507936508,
+        "avgReturn": 1.023907749289205,
+        "profitFactor": 2.8471707532721826,
         "maxDrawdown": 13.935030989562225
       },
       "horizon5": {
-        "signals": 60,
+        "signals": 61,
         "wins": 39,
-        "losses": 21,
-        "winRate": 65,
-        "avgReturn": 1.5767244482082867,
-        "profitFactor": 3.2907612847787377,
+        "losses": 22,
+        "winRate": 63.934426229508205,
+        "avgReturn": 1.5339568297074866,
+        "profitFactor": 3.2105250137824277,
         "maxDrawdown": 16.219414616874584
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 80.56809553474294,
-          "entry": 1585.699951171875,
-          "exit": 1598.699951171875,
-          "horizon": 1,
-          "returnPct": 0.8198272308952648,
-          "favorablePct": 1.7783990736297106,
-          "adversePct": -0.5486505290894117,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -1548,6 +1535,19 @@
           "favorablePct": 0.2382370458606342,
           "adversePct": -1.417513331037823,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 64.84500114501867,
+          "entry": 1678.4000244140625,
+          "exit": 1649.300048828125,
+          "horizon": 1,
+          "returnPct": -1.7337926097860001,
+          "favorablePct": 0.2740690847846894,
+          "adversePct": -2.222357500331107,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -1556,7 +1556,7 @@
       "name": "SBIN",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 65,
         "wins": 38,
@@ -1852,48 +1852,35 @@
       "name": "AXISBANK",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 69,
         "wins": 33,
         "losses": 36,
         "winRate": 47.82608695652174,
-        "avgReturn": -0.004565276130460488,
-        "profitFactor": 0.9940355213762843,
-        "maxDrawdown": 18.118005346898762
+        "avgReturn": 0.004748339980219974,
+        "profitFactor": 1.0062800659991546,
+        "maxDrawdown": 18.118005346898798
       },
       "horizon3": {
         "signals": 67,
-        "wins": 33,
-        "losses": 34,
-        "winRate": 49.25373134328358,
-        "avgReturn": -0.33816261638198936,
-        "profitFactor": 0.7362975838486557,
-        "maxDrawdown": 44.53281560264656
+        "wins": 34,
+        "losses": 33,
+        "winRate": 50.74626865671642,
+        "avgReturn": -0.2335760654069243,
+        "profitFactor": 0.807533434625575,
+        "maxDrawdown": 42.21592498059488
       },
       "horizon5": {
         "signals": 65,
-        "wins": 31,
-        "losses": 34,
-        "winRate": 47.69230769230769,
-        "avgReturn": -0.5319461526529001,
-        "profitFactor": 0.691689765828695,
-        "maxDrawdown": 57.62741126086254
+        "wins": 32,
+        "losses": 33,
+        "winRate": 49.23076923076923,
+        "avgReturn": -0.4979679104277563,
+        "profitFactor": 0.7085227709795838,
+        "maxDrawdown": 57.62741126086253
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 75.36877534716614,
-          "entry": 1344,
-          "exit": 1369,
-          "horizon": 1,
-          "returnPct": 1.8601190476190466,
-          "favorablePct": 2.29167029971169,
-          "adversePct": -0.8110137212844148,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -2140,6 +2127,19 @@
           "favorablePct": 0.6114130434782705,
           "adversePct": -1.351903832477075,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 65.6949860910984,
+          "entry": 1460,
+          "exit": 1450.9000244140625,
+          "horizon": 1,
+          "returnPct": -0.6232859990368156,
+          "favorablePct": 1.3013698630137016,
+          "adversePct": -1.1712312045162654,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -2148,48 +2148,35 @@
       "name": "KOTAKBANK",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 68,
-        "wins": 39,
-        "losses": 29,
-        "winRate": 57.35294117647059,
-        "avgReturn": 0.4300898981121158,
-        "profitFactor": 1.9412620359905566,
-        "maxDrawdown": 9.470243532797323
+        "wins": 38,
+        "losses": 30,
+        "winRate": 55.88235294117647,
+        "avgReturn": 0.3342792870130567,
+        "profitFactor": 1.706041386487898,
+        "maxDrawdown": 9.470243532797308
       },
       "horizon3": {
-        "signals": 67,
-        "wins": 44,
+        "signals": 66,
+        "wins": 43,
         "losses": 23,
-        "winRate": 65.67164179104478,
-        "avgReturn": 0.9367226118735109,
-        "profitFactor": 2.8375239669217187,
-        "maxDrawdown": 15.293327057212972
+        "winRate": 65.15151515151516,
+        "avgReturn": 0.8872978598174467,
+        "profitFactor": 2.7145911399681495,
+        "maxDrawdown": 15.293327057212974
       },
       "horizon5": {
         "signals": 65,
-        "wins": 42,
-        "losses": 23,
-        "winRate": 64.61538461538461,
-        "avgReturn": 1.2690669631361116,
-        "profitFactor": 2.8108907404408425,
+        "wins": 41,
+        "losses": 24,
+        "winRate": 63.07692307692307,
+        "avgReturn": 1.1827475555694253,
+        "profitFactor": 2.6732677782581336,
         "maxDrawdown": 27.447895586918353
       },
       "last20Signals": [
-        {
-          "date": "2026-11-13",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 79.86577043747667,
-          "entry": 490.3999938964844,
-          "exit": 494.20001220703125,
-          "horizon": 1,
-          "returnPct": 0.7748813943396993,
-          "favorablePct": 1.5293638037000346,
-          "adversePct": -1.3152491373836783,
-          "win": true
-        },
         {
           "date": "2026-11-16",
           "direction": "BULLISH",
@@ -2436,6 +2423,19 @@
           "favorablePct": 0.3244800711311724,
           "adversePct": -2.0423767338049514,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 61.629973621673436,
+          "entry": 525,
+          "exit": 519.0999755859375,
+          "horizon": 1,
+          "returnPct": -1.1238141741071406,
+          "favorablePct": 0,
+          "adversePct": -2.3047572544642847,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -2444,48 +2444,35 @@
       "name": "INDUSINDBK",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 63,
+        "signals": 64,
         "wins": 30,
-        "losses": 33,
-        "winRate": 47.61904761904761,
-        "avgReturn": 0.1549712777746682,
-        "profitFactor": 1.1769015268710612,
-        "maxDrawdown": 15.795692025967945
+        "losses": 34,
+        "winRate": 46.875,
+        "avgReturn": -1.3808322961732356,
+        "profitFactor": 0.42362665936716654,
+        "maxDrawdown": 100
       },
       "horizon3": {
-        "signals": 61,
-        "wins": 37,
+        "signals": 62,
+        "wins": 38,
         "losses": 24,
-        "winRate": 60.65573770491803,
-        "avgReturn": 0.7835186402902088,
-        "profitFactor": 1.77226951516561,
-        "maxDrawdown": 22.905305572952138
+        "winRate": 61.29032258064516,
+        "avgReturn": -0.824171305162392,
+        "profitFactor": 0.6834907716418454,
+        "maxDrawdown": 100
       },
       "horizon5": {
-        "signals": 59,
-        "wins": 36,
+        "signals": 60,
+        "wins": 37,
         "losses": 23,
-        "winRate": 61.016949152542374,
-        "avgReturn": 1.1349643764784194,
-        "profitFactor": 2.0137655253188287,
+        "winRate": 61.66666666666667,
+        "avgReturn": 1.1753312719681783,
+        "profitFactor": 2.0676153716413457,
         "maxDrawdown": 30.31530121889664
       },
       "last20Signals": [
-        {
-          "date": "2026-11-06",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 56.1685951340128,
-          "entry": 907.8499755859375,
-          "exit": 895,
-          "horizon": 1,
-          "returnPct": -1.4154294136147327,
-          "favorablePct": 2.2635952393854186,
-          "adversePct": -2.918984492222576,
-          "win": false
-        },
         {
           "date": "2026-11-12",
           "direction": "BULLISH",
@@ -2726,11 +2713,24 @@
           "score": 4,
           "rsi": 42.893081761006286,
           "entry": 982,
-          "exit": 963.7000122070312,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -1.8635425451088317,
-          "favorablePct": 3.019350754996175,
-          "adversePct": -1.8635425451088317,
+          "returnPct": -100,
+          "favorablePct": 1.7006122410418767,
+          "adversePct": -100,
+          "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 56.76470588235294,
+          "entry": 0,
+          "exit": 972.4000244140625,
+          "horizon": 1,
+          "returnPct": null,
+          "favorablePct": 0,
+          "adversePct": 0,
           "win": false
         }
       ],
@@ -2740,15 +2740,15 @@
       "name": "BAJFINANCE",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 60,
-        "wins": 32,
-        "losses": 28,
-        "winRate": 53.333333333333336,
-        "avgReturn": 0.2725187542871701,
-        "profitFactor": 1.3891866907868538,
-        "maxDrawdown": 13.223744673799109
+        "signals": 61,
+        "wins": 31,
+        "losses": 30,
+        "winRate": 50.81967213114754,
+        "avgReturn": -1.3754967503051705,
+        "profitFactor": 0.40917408636746244,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 59,
@@ -2760,28 +2760,15 @@
         "maxDrawdown": 29.77845322497441
       },
       "horizon5": {
-        "signals": 58,
+        "signals": 59,
         "wins": 37,
-        "losses": 21,
-        "winRate": 63.793103448275865,
-        "avgReturn": 0.16593406863885268,
-        "profitFactor": 1.1043114708016766,
+        "losses": 22,
+        "winRate": 62.71186440677966,
+        "avgReturn": 0.15656798876744382,
+        "profitFactor": 1.0997027723212458,
         "maxDrawdown": 48.286558753699076
       },
       "last20Signals": [
-        {
-          "date": "2026-11-02",
-          "direction": "BEARISH",
-          "score": -4,
-          "rsi": 44.98800080326411,
-          "entry": 940.25,
-          "exit": 970,
-          "horizon": 1,
-          "returnPct": -3.0670103092783507,
-          "favorablePct": 0.015958346767219744,
-          "adversePct": -3.9777381251498656,
-          "win": false
-        },
         {
           "date": "2026-11-05",
           "direction": "BULLISH",
@@ -3022,12 +3009,25 @@
           "score": 6,
           "rsi": 45.11277746928736,
           "entry": 1091.9000244140625,
-          "exit": 1094.699951171875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.25642702584560695,
-          "favorablePct": 1.740086049562617,
-          "adversePct": -0.384657308203773,
-          "win": true
+          "returnPct": -100,
+          "favorablePct": 1.7309299378580612,
+          "adversePct": -100,
+          "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 51.61943479906811,
+          "entry": 0,
+          "exit": 1086.199951171875,
+          "horizon": 1,
+          "returnPct": null,
+          "favorablePct": 0,
+          "adversePct": 0,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -3036,14 +3036,14 @@
       "name": "BAJAJFINSV",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 59,
+        "signals": 60,
         "wins": 33,
-        "losses": 26,
-        "winRate": 55.932203389830505,
-        "avgReturn": 0.3158781126140006,
-        "profitFactor": 1.5851493092583477,
+        "losses": 27,
+        "winRate": 55.00000000000001,
+        "avgReturn": 0.2944961153954472,
+        "profitFactor": 1.5384381753643617,
         "maxDrawdown": 11.499072591476505
       },
       "horizon3": {
@@ -3065,19 +3065,6 @@
         "maxDrawdown": 47.86463922209834
       },
       "last20Signals": [
-        {
-          "date": "2026-11-02",
-          "direction": "BEARISH",
-          "score": -6,
-          "rsi": 35.692961510611795,
-          "entry": 1667,
-          "exit": 1718.0999755859375,
-          "horizon": 1,
-          "returnPct": -2.9742143246646924,
-          "favorablePct": 0,
-          "adversePct": -3.1939605110336777,
-          "win": false
-        },
         {
           "date": "2026-11-03",
           "direction": "BEARISH",
@@ -3324,6 +3311,19 @@
           "favorablePct": 1.5691489361702171,
           "adversePct": -0.34042683053523426,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 51.36917403865022,
+          "entry": 1902.699951171875,
+          "exit": 1884.300048828125,
+          "horizon": 1,
+          "returnPct": -0.9670417204992066,
+          "favorablePct": 0.357389446714218,
+          "adversePct": -1.529404337663165,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -3332,48 +3332,35 @@
       "name": "SHRIRAMFIN",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 67,
-        "wins": 42,
-        "losses": 25,
-        "winRate": 62.68656716417911,
-        "avgReturn": 0.22243555474265683,
-        "profitFactor": 1.2395415673626937,
-        "maxDrawdown": 29.470481861091535
+        "wins": 43,
+        "losses": 24,
+        "winRate": 64.17910447761194,
+        "avgReturn": 0.2873413297469871,
+        "profitFactor": 1.3281051231802738,
+        "maxDrawdown": 29.470481861091585
       },
       "horizon3": {
         "signals": 65,
-        "wins": 42,
-        "losses": 23,
-        "winRate": 64.61538461538461,
-        "avgReturn": 0.3894122367730061,
-        "profitFactor": 1.2585360816485798,
-        "maxDrawdown": 54.160110607687415
+        "wins": 43,
+        "losses": 22,
+        "winRate": 66.15384615384615,
+        "avgReturn": 0.446307404482891,
+        "profitFactor": 1.3049043319169789,
+        "maxDrawdown": 54.16011060768741
       },
       "horizon5": {
         "signals": 63,
-        "wins": 41,
-        "losses": 22,
-        "winRate": 65.07936507936508,
-        "avgReturn": 0.27317688631363013,
-        "profitFactor": 1.1242204160327358,
+        "wins": 42,
+        "losses": 21,
+        "winRate": 66.66666666666666,
+        "avgReturn": 0.4316596675101211,
+        "profitFactor": 1.2087478720023508,
         "maxDrawdown": 71.7410627301875
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 67.67677494211932,
-          "entry": 980,
-          "exit": 982.8499755859375,
-          "horizon": 1,
-          "returnPct": 0.29081383529974136,
-          "favorablePct": 1.6020420619419662,
-          "adversePct": -1.464283223054852,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -3620,6 +3607,19 @@
           "favorablePct": 2.089884897296357,
           "adversePct": -0.6397327949041909,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -8,
+          "rsi": 21.391008609840384,
+          "entry": 897,
+          "exit": 889.7999877929688,
+          "horizon": 1,
+          "returnPct": 0.8091719831206046,
+          "favorablePct": 0.8771915976034217,
+          "adversePct": -1.4285714285714235,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -3628,48 +3628,35 @@
       "name": "INFY",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 58,
+        "signals": 59,
         "wins": 30,
-        "losses": 28,
-        "winRate": 51.724137931034484,
-        "avgReturn": 0.217075725908182,
-        "profitFactor": 1.2467630113724428,
+        "losses": 29,
+        "winRate": 50.847457627118644,
+        "avgReturn": 0.13355151730767487,
+        "profitFactor": 1.1413800058720585,
         "maxDrawdown": 12.623928247783795
       },
       "horizon3": {
-        "signals": 56,
+        "signals": 57,
         "wins": 26,
-        "losses": 30,
-        "winRate": 46.42857142857143,
-        "avgReturn": -0.32410171867835164,
-        "profitFactor": 0.8048359560029954,
-        "maxDrawdown": 33.32231538627793
+        "losses": 31,
+        "winRate": 45.614035087719294,
+        "avgReturn": -0.4430277354947302,
+        "profitFactor": 0.7477265048455242,
+        "maxDrawdown": 36.34585065713047
       },
       "horizon5": {
-        "signals": 54,
+        "signals": 55,
         "wins": 24,
-        "losses": 30,
-        "winRate": 44.44444444444444,
-        "avgReturn": -0.5452920129775869,
-        "profitFactor": 0.7472019729335215,
+        "losses": 31,
+        "winRate": 43.63636363636363,
+        "avgReturn": -0.6959005218738454,
+        "profitFactor": 0.6945568331141099,
         "maxDrawdown": 53.25562545834862
       },
       "last20Signals": [
-        {
-          "date": "2026-11-03",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 69.31506849315069,
-          "entry": 1155.699951171875,
-          "exit": 1128.199951171875,
-          "horizon": 1,
-          "returnPct": -2.3795103540598994,
-          "favorablePct": 0.5451284151856806,
-          "adversePct": -3.6860757450704495,
-          "win": false
-        },
         {
           "date": "2026-11-04",
           "direction": "BULLISH",
@@ -3916,6 +3903,19 @@
           "favorablePct": 0.8278894413369375,
           "adversePct": -2.6509509907825635,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 4,
+          "rsi": 62.558538186462414,
+          "entry": 1184.5,
+          "exit": 1128.699951171875,
+          "horizon": 1,
+          "returnPct": -4.71085258152174,
+          "favorablePct": 0.21105951878430673,
+          "adversePct": -4.9387927395525555,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -3924,48 +3924,35 @@
       "name": "TCS",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 63,
+        "signals": 64,
         "wins": 33,
-        "losses": 30,
-        "winRate": 52.38095238095239,
-        "avgReturn": 0.22018627295123877,
-        "profitFactor": 1.2702287468990276,
+        "losses": 31,
+        "winRate": 51.5625,
+        "avgReturn": 0.18623059887930327,
+        "profitFactor": 1.2236740393038157,
         "maxDrawdown": 11.478888649084807
       },
       "horizon3": {
-        "signals": 61,
+        "signals": 62,
         "wins": 28,
-        "losses": 33,
-        "winRate": 45.90163934426229,
-        "avgReturn": 0.025038229726674962,
-        "profitFactor": 1.0162631003093479,
+        "losses": 34,
+        "winRate": 45.16129032258064,
+        "avgReturn": -0.02148151608864919,
+        "profitFactor": 0.9862373585060649,
         "maxDrawdown": 27.232305383047567
       },
       "horizon5": {
-        "signals": 59,
+        "signals": 60,
         "wins": 26,
-        "losses": 33,
-        "winRate": 44.06779661016949,
-        "avgReturn": -0.36517840281034847,
-        "profitFactor": 0.8273866908579536,
+        "losses": 34,
+        "winRate": 43.333333333333336,
+        "avgReturn": -0.41786075281326057,
+        "profitFactor": 0.8046553985950574,
         "maxDrawdown": 50.43198282770247
       },
       "last20Signals": [
-        {
-          "date": "2026-11-05",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 64.04541521631549,
-          "entry": 2479,
-          "exit": 2498.5,
-          "horizon": 1,
-          "returnPct": 0.786607503025416,
-          "favorablePct": 3.46914078257361,
-          "adversePct": -0.16135538523598392,
-          "win": true
-        },
         {
           "date": "2026-11-06",
           "direction": "BULLISH",
@@ -4212,6 +4199,19 @@
           "favorablePct": 1.6666685246622848,
           "adversePct": -1.152969894525302,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 4,
+          "rsi": 61.07844077780447,
+          "entry": 2637,
+          "exit": 2585.5,
+          "horizon": 1,
+          "returnPct": -1.9529768676526338,
+          "favorablePct": 1.3196833078545689,
+          "adversePct": -2.464922260144098,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -4220,48 +4220,35 @@
       "name": "HCLTECH",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 61,
+        "signals": 62,
         "wins": 27,
-        "losses": 34,
-        "winRate": 44.26229508196721,
-        "avgReturn": -0.21084928003558032,
-        "profitFactor": 0.8141748888612386,
+        "losses": 35,
+        "winRate": 43.54838709677419,
+        "avgReturn": -0.2793121391239056,
+        "profitFactor": 0.7649338391870076,
         "maxDrawdown": 21.401703727968847
       },
       "horizon3": {
-        "signals": 59,
+        "signals": 60,
         "wins": 27,
-        "losses": 32,
-        "winRate": 45.76271186440678,
-        "avgReturn": -0.6937360377240943,
-        "profitFactor": 0.65171605310481,
+        "losses": 33,
+        "winRate": 45,
+        "avgReturn": -0.7647544680933432,
+        "profitFactor": 0.625350290106381,
         "maxDrawdown": 42.98218998007049
       },
       "horizon5": {
-        "signals": 57,
+        "signals": 58,
         "wins": 28,
-        "losses": 29,
-        "winRate": 49.122807017543856,
-        "avgReturn": -0.7624267520227626,
-        "profitFactor": 0.7069104811543626,
+        "losses": 30,
+        "winRate": 48.275862068965516,
+        "avgReturn": -0.8347097711237327,
+        "profitFactor": 0.6840520585318601,
         "maxDrawdown": 60.78685736316633
       },
       "last20Signals": [
-        {
-          "date": "2026-11-05",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 69.4223296485247,
-          "entry": 1431.5,
-          "exit": 1440,
-          "horizon": 1,
-          "returnPct": 0.5937827453719846,
-          "favorablePct": 2.6196297589940576,
-          "adversePct": -0.34928396786587657,
-          "win": true
-        },
         {
           "date": "2026-11-06",
           "direction": "BULLISH",
@@ -4508,6 +4495,19 @@
           "favorablePct": 1.686089761454701,
           "adversePct": -1.9660146899198705,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 64.90960524946479,
+          "entry": 1541.9000244140625,
+          "exit": 1473.199951171875,
+          "horizon": 1,
+          "returnPct": -4.455546543511746,
+          "favorablePct": 0.36318668508132923,
+          "adversePct": -4.533369434287748,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -4516,48 +4516,35 @@
       "name": "WIPRO",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 63,
+        "signals": 64,
         "wins": 31,
-        "losses": 32,
-        "winRate": 49.2063492063492,
-        "avgReturn": 0.11221118200227034,
-        "profitFactor": 1.111352560677496,
-        "maxDrawdown": 21.547196675762944
+        "losses": 33,
+        "winRate": 48.4375,
+        "avgReturn": 0.0667682527291881,
+        "profitFactor": 1.064469590531941,
+        "maxDrawdown": 23.740843981191436
       },
       "horizon3": {
-        "signals": 61,
+        "signals": 62,
         "wins": 30,
-        "losses": 31,
-        "winRate": 49.18032786885246,
-        "avgReturn": 0.07790760823313651,
-        "profitFactor": 1.047599723164077,
-        "maxDrawdown": 35.143202971323234
+        "losses": 32,
+        "winRate": 48.38709677419355,
+        "avgReturn": 0.021258373009452672,
+        "profitFactor": 1.0127622891364247,
+        "maxDrawdown": 37.37060912143556
       },
       "horizon5": {
-        "signals": 59,
+        "signals": 60,
         "wins": 35,
-        "losses": 24,
-        "winRate": 59.32203389830508,
-        "avgReturn": 0.05068400963074441,
-        "profitFactor": 1.0265054071535524,
+        "losses": 25,
+        "winRate": 58.333333333333336,
+        "avgReturn": -0.04804555662864019,
+        "profitFactor": 0.9757128384722311,
         "maxDrawdown": 46.75776712571533
       },
       "last20Signals": [
-        {
-          "date": "2026-11-04",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 79.49552261969427,
-          "entry": 196.60000610351562,
-          "exit": 198.39999389648438,
-          "horizon": 1,
-          "returnPct": 0.9155583606752282,
-          "favorablePct": 1.327568936583523,
-          "adversePct": -2.136323538474272,
-          "win": true
-        },
         {
           "date": "2026-11-05",
           "direction": "BULLISH",
@@ -4804,6 +4791,19 @@
           "favorablePct": 1.1018410960476066,
           "adversePct": -1.9408700926046851,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 4,
+          "rsi": 60.07236462164853,
+          "entry": 196.6999969482422,
+          "exit": 191.1999969482422,
+          "horizon": 1,
+          "returnPct": -2.796136291474993,
+          "favorablePct": 0.3507892486586117,
+          "adversePct": -2.8469704787032035,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -4812,48 +4812,35 @@
       "name": "TECHM",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 62,
+        "signals": 63,
         "wins": 30,
-        "losses": 32,
-        "winRate": 48.38709677419355,
-        "avgReturn": 0.10379860215595464,
-        "profitFactor": 1.1245369634814026,
+        "losses": 33,
+        "winRate": 47.61904761904761,
+        "avgReturn": 0.08242422495334346,
+        "profitFactor": 1.0981272015914347,
         "maxDrawdown": 11.748208570805083
       },
       "horizon3": {
-        "signals": 60,
+        "signals": 61,
         "wins": 31,
-        "losses": 29,
-        "winRate": 51.66666666666667,
-        "avgReturn": -0.4582964974713659,
-        "profitFactor": 0.7191233027908472,
+        "losses": 30,
+        "winRate": 50.81967213114754,
+        "avgReturn": -0.45995869169776854,
+        "profitFactor": 0.7150354681344466,
         "maxDrawdown": 36.72854290716978
       },
       "horizon5": {
-        "signals": 58,
+        "signals": 59,
         "wins": 27,
-        "losses": 31,
-        "winRate": 46.55172413793103,
-        "avgReturn": -1.2213784903476215,
-        "profitFactor": 0.5036428709649448,
+        "losses": 32,
+        "winRate": 45.76271186440678,
+        "avgReturn": -1.2303861226180575,
+        "profitFactor": 0.4975323696312396,
         "maxDrawdown": 62.99367116705308
       },
       "last20Signals": [
-        {
-          "date": "2026-11-06",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 72.2838646673387,
-          "entry": 918.8499755859375,
-          "exit": 902.5,
-          "horizon": 1,
-          "returnPct": -1.7793955509996406,
-          "favorablePct": 1.2134760527095168,
-          "adversePct": -2.394297282967317,
-          "win": false
-        },
         {
           "date": "2026-11-09",
           "direction": "BULLISH",
@@ -5100,6 +5087,19 @@
           "favorablePct": 2.6100654522078104,
           "adversePct": -0.7337526205450695,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 4,
+          "rsi": 61.535520300653474,
+          "entry": 953.5,
+          "exit": 941.6500244140625,
+          "horizon": 1,
+          "returnPct": -1.2427871616085495,
+          "favorablePct": 2.6638725132734686,
+          "adversePct": -1.9402202412165725,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -5108,48 +5108,35 @@
       "name": "LT",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 64,
-        "wins": 35,
-        "losses": 29,
-        "winRate": 54.6875,
-        "avgReturn": 0.3281772102557946,
-        "profitFactor": 1.7318384186331934,
-        "maxDrawdown": 7.852982594657725
+        "wins": 36,
+        "losses": 28,
+        "winRate": 56.25,
+        "avgReturn": 0.4134836864172469,
+        "profitFactor": 1.9954207335187784,
+        "maxDrawdown": 7.852982594657701
       },
       "horizon3": {
         "signals": 62,
         "wins": 38,
         "losses": 24,
         "winRate": 61.29032258064516,
-        "avgReturn": 0.6678375709184281,
-        "profitFactor": 2.2482799507032256,
-        "maxDrawdown": 12.608459897409393
+        "avgReturn": 0.6010805179237013,
+        "profitFactor": 1.99886536533422,
+        "maxDrawdown": 12.608459897409388
       },
       "horizon5": {
         "signals": 61,
-        "wins": 39,
-        "losses": 22,
-        "winRate": 63.934426229508205,
-        "avgReturn": 0.8679370119676078,
-        "profitFactor": 2.202470005203524,
+        "wins": 40,
+        "losses": 21,
+        "winRate": 65.57377049180327,
+        "avgReturn": 0.9899225405868659,
+        "profitFactor": 2.4801531276084146,
         "maxDrawdown": 23.775644468362973
       },
       "last20Signals": [
-        {
-          "date": "2026-11-09",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 92.30771498109362,
-          "entry": 4145,
-          "exit": 4212,
-          "horizon": 1,
-          "returnPct": 1.6164053075995222,
-          "favorablePct": 2.750301568154412,
-          "adversePct": -1.1483738879674354,
-          "win": true
-        },
         {
           "date": "2026-11-11",
           "direction": "BULLISH",
@@ -5396,6 +5383,19 @@
           "favorablePct": 2.464430209628299,
           "adversePct": -0.3815396801032933,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 57.82286253035338,
+          "entry": 4212.39990234375,
+          "exit": 4353.2998046875,
+          "horizon": 1,
+          "returnPct": 3.344884284736449,
+          "favorablePct": 3.4089853998988007,
+          "adversePct": -1.2035824757056224,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -5404,48 +5404,35 @@
       "name": "BHARTIARTL",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 64,
-        "wins": 39,
+        "signals": 65,
+        "wins": 40,
         "losses": 25,
-        "winRate": 60.9375,
-        "avgReturn": 0.11426672173027938,
-        "profitFactor": 1.1803565776350602,
+        "winRate": 61.53846153846154,
+        "avgReturn": 0.11869375360228449,
+        "profitFactor": 1.1902713786169017,
         "maxDrawdown": 15.146344689749364
       },
       "horizon3": {
-        "signals": 63,
+        "signals": 64,
         "wins": 41,
-        "losses": 22,
-        "winRate": 65.07936507936508,
-        "avgReturn": 0.40234436596979495,
-        "profitFactor": 1.5078981369175875,
+        "losses": 23,
+        "winRate": 64.0625,
+        "avgReturn": 0.373024995864842,
+        "profitFactor": 1.4646374077082267,
         "maxDrawdown": 24.72201478363207
       },
       "horizon5": {
-        "signals": 61,
-        "wins": 40,
+        "signals": 62,
+        "wins": 41,
         "losses": 21,
-        "winRate": 65.57377049180327,
-        "avgReturn": 0.6982862143180124,
-        "profitFactor": 1.649496330104153,
+        "winRate": 66.12903225806451,
+        "avgReturn": 0.7022335595227399,
+        "profitFactor": 1.6638755407707688,
         "maxDrawdown": 30.709710067841534
       },
       "last20Signals": [
-        {
-          "date": "2026-11-06",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 78.89483960870811,
-          "entry": 2120,
-          "exit": 2072.10009765625,
-          "horizon": 1,
-          "returnPct": -2.2594293558372613,
-          "favorablePct": 0,
-          "adversePct": -3.754715829525357,
-          "win": false
-        },
         {
           "date": "2026-11-09",
           "direction": "BULLISH",
@@ -5692,6 +5679,19 @@
           "favorablePct": 0.2221449246494478,
           "adversePct": -2.1202110604817137,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -4,
+          "rsi": 33.34324006747211,
+          "entry": 2022.9000244140625,
+          "exit": 2014.800048828125,
+          "horizon": 1,
+          "returnPct": 0.4020237934106108,
+          "favorablePct": 1.018727810939457,
+          "adversePct": -1.0564918359470488,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -5700,33 +5700,33 @@
       "name": "ITC",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 62,
-        "wins": 34,
+        "signals": 61,
+        "wins": 33,
         "losses": 28,
-        "winRate": 54.83870967741935,
-        "avgReturn": 0.20653014823105703,
-        "profitFactor": 1.3615338421820644,
-        "maxDrawdown": 17.136565544242533
+        "winRate": 54.09836065573771,
+        "avgReturn": 0.19254733389274217,
+        "profitFactor": 1.3316203359642096,
+        "maxDrawdown": 17.136565544242583
       },
       "horizon3": {
         "signals": 60,
-        "wins": 34,
-        "losses": 26,
-        "winRate": 56.666666666666664,
-        "avgReturn": 0.5424257345809812,
-        "profitFactor": 1.7099552211847802,
-        "maxDrawdown": 27.014692417345447
+        "wins": 33,
+        "losses": 27,
+        "winRate": 55.00000000000001,
+        "avgReturn": 0.4327267377978789,
+        "profitFactor": 1.5641268755190225,
+        "maxDrawdown": 27.014692417345422
       },
       "horizon5": {
         "signals": 59,
-        "wins": 31,
-        "losses": 28,
-        "winRate": 52.54237288135594,
-        "avgReturn": 0.5146440454772844,
-        "profitFactor": 1.4633961144863774,
-        "maxDrawdown": 37.922581055432595
+        "wins": 30,
+        "losses": 29,
+        "winRate": 50.847457627118644,
+        "avgReturn": 0.4689476143163652,
+        "profitFactor": 1.4183430117039189,
+        "maxDrawdown": 37.92258105543264
       },
       "last20Signals": [
         {
@@ -5996,48 +5996,35 @@
       "name": "HINDUNILVR",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 69,
-        "wins": 45,
-        "losses": 24,
-        "winRate": 65.21739130434783,
-        "avgReturn": 0.5992019121708467,
-        "profitFactor": 2.4636060062240097,
-        "maxDrawdown": 7.570320861151295
+        "wins": 44,
+        "losses": 25,
+        "winRate": 63.76811594202898,
+        "avgReturn": 0.5673012610123636,
+        "profitFactor": 2.3318929445699967,
+        "maxDrawdown": 7.570320861151303
       },
       "horizon3": {
         "signals": 67,
-        "wins": 47,
-        "losses": 20,
-        "winRate": 70.1492537313433,
-        "avgReturn": 1.0285566973082931,
-        "profitFactor": 2.8260666481342565,
-        "maxDrawdown": 17.692773846796346
+        "wins": 46,
+        "losses": 21,
+        "winRate": 68.65671641791045,
+        "avgReturn": 0.9538178570361742,
+        "profitFactor": 2.615862023022131,
+        "maxDrawdown": 17.692773846796356
       },
       "horizon5": {
         "signals": 65,
-        "wins": 48,
-        "losses": 17,
-        "winRate": 73.84615384615385,
-        "avgReturn": 1.3701685081363362,
-        "profitFactor": 2.933950314290063,
-        "maxDrawdown": 28.263624139980127
+        "wins": 47,
+        "losses": 18,
+        "winRate": 72.3076923076923,
+        "avgReturn": 1.2744863942201246,
+        "profitFactor": 2.674560927468362,
+        "maxDrawdown": 28.26362413998013
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 80.02023538024623,
-          "entry": 1987,
-          "exit": 2009.9000244140625,
-          "horizon": 1,
-          "returnPct": 1.152492421442508,
-          "favorablePct": 1.8872672370407573,
-          "adversePct": -0.3875164152931543,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -6284,6 +6271,19 @@
           "favorablePct": 1.2545498934659172,
           "adversePct": -1.5772705078125004,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 4,
+          "rsi": 70.54302045955686,
+          "entry": 2200,
+          "exit": 2174.89990234375,
+          "horizon": 1,
+          "returnPct": -1.1409135298295459,
+          "favorablePct": 0.08635919744317544,
+          "adversePct": -1.5454545454545499,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -6292,7 +6292,7 @@
       "name": "NESTLEIND",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 59,
         "wins": 30,
@@ -6312,13 +6312,13 @@
         "maxDrawdown": 33.748278610637996
       },
       "horizon5": {
-        "signals": 58,
-        "wins": 35,
+        "signals": 59,
+        "wins": 36,
         "losses": 23,
-        "winRate": 60.3448275862069,
-        "avgReturn": 0.6781785171901998,
-        "profitFactor": 1.4799511568219275,
-        "maxDrawdown": 41.72197568505452
+        "winRate": 61.016949152542374,
+        "avgReturn": -0.9915652706954039,
+        "profitFactor": 0.6755935671816822,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -6588,14 +6588,14 @@
       "name": "MARUTI",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 70,
-        "wins": 41,
+        "signals": 69,
+        "wins": 40,
         "losses": 29,
-        "winRate": 58.57142857142858,
-        "avgReturn": 0.8427654007484303,
-        "profitFactor": 2.7422988650301843,
+        "winRate": 57.971014492753625,
+        "avgReturn": 0.8215511657006155,
+        "profitFactor": 2.674177970663752,
         "maxDrawdown": 9.51169696286461
       },
       "horizon3": {
@@ -6603,18 +6603,18 @@
         "wins": 47,
         "losses": 21,
         "winRate": 69.11764705882352,
-        "avgReturn": 1.6810523535905422,
-        "profitFactor": 3.799696415335163,
+        "avgReturn": 1.6616128490562363,
+        "profitFactor": 3.7673210338996346,
         "maxDrawdown": 16.292397964295866
       },
       "horizon5": {
         "signals": 66,
-        "wins": 46,
-        "losses": 20,
-        "winRate": 69.6969696969697,
-        "avgReturn": 2.2924603114382256,
-        "profitFactor": 4.549788638332534,
-        "maxDrawdown": 18.738298342929195
+        "wins": 45,
+        "losses": 21,
+        "winRate": 68.18181818181817,
+        "avgReturn": 2.1849913297008006,
+        "profitFactor": 4.376980472894113,
+        "maxDrawdown": 18.738298342929173
       },
       "last20Signals": [
         {
@@ -6884,48 +6884,35 @@
       "name": "M&M",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 63,
         "wins": 36,
         "losses": 27,
         "winRate": 57.14285714285714,
-        "avgReturn": 0.7260713465735007,
-        "profitFactor": 2.498819292967902,
-        "maxDrawdown": 11.994515592875365
+        "avgReturn": 0.7673559196387627,
+        "profitFactor": 2.7316163453388578,
+        "maxDrawdown": 11.99451559287537
       },
       "horizon3": {
-        "signals": 62,
+        "signals": 61,
         "wins": 37,
-        "losses": 25,
-        "winRate": 59.67741935483871,
-        "avgReturn": 1.4029538932899392,
-        "profitFactor": 3.0258694642350097,
-        "maxDrawdown": 19.43068604198528
+        "losses": 24,
+        "winRate": 60.65573770491803,
+        "avgReturn": 1.4989719648457696,
+        "profitFactor": 3.376102117332212,
+        "maxDrawdown": 19.430686041985286
       },
       "horizon5": {
-        "signals": 62,
+        "signals": 61,
         "wins": 42,
-        "losses": 20,
-        "winRate": 67.74193548387096,
-        "avgReturn": 1.8520608115202577,
-        "profitFactor": 2.8874262554321763,
-        "maxDrawdown": 20.654779155971994
+        "losses": 19,
+        "winRate": 68.85245901639344,
+        "avgReturn": 1.9993480374613752,
+        "profitFactor": 3.270894034207941,
+        "maxDrawdown": 20.654779155971983
       },
       "last20Signals": [
-        {
-          "date": "2026-11-05",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 70.85815665105464,
-          "entry": 3010,
-          "exit": 3287.199951171875,
-          "horizon": 1,
-          "returnPct": 9.20930070338455,
-          "favorablePct": 9.20930070338455,
-          "adversePct": -0.8571444793396998,
-          "win": true
-        },
         {
           "date": "2026-11-06",
           "direction": "BULLISH",
@@ -7172,6 +7159,19 @@
           "favorablePct": 0.7401081696555734,
           "adversePct": -1.383435743132655,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 53.73461511227852,
+          "entry": 3510,
+          "exit": 3494,
+          "horizon": 1,
+          "returnPct": -0.4558404558404505,
+          "favorablePct": 0.911680911680901,
+          "adversePct": -1.0826210826210825,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -7180,48 +7180,35 @@
       "name": "EICHERMOT",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 64,
         "wins": 38,
         "losses": 26,
         "winRate": 59.375,
-        "avgReturn": 0.4075951939649301,
-        "profitFactor": 1.7328367461755805,
-        "maxDrawdown": 16.398420112064134
+        "avgReturn": 0.4161365662133672,
+        "profitFactor": 1.7481937266775578,
+        "maxDrawdown": 16.39842011206416
       },
       "horizon3": {
         "signals": 62,
-        "wins": 37,
-        "losses": 25,
-        "winRate": 59.67741935483871,
-        "avgReturn": 0.7022563112452366,
-        "profitFactor": 1.8492387515543818,
-        "maxDrawdown": 23.112734534000325
+        "wins": 38,
+        "losses": 24,
+        "winRate": 61.29032258064516,
+        "avgReturn": 0.752317866436482,
+        "profitFactor": 1.931102957101414,
+        "maxDrawdown": 23.112734534000367
       },
       "horizon5": {
         "signals": 60,
-        "wins": 38,
-        "losses": 22,
-        "winRate": 63.33333333333333,
-        "avgReturn": 1.2040075443299152,
-        "profitFactor": 2.283214406342496,
-        "maxDrawdown": 25.47868208293224
+        "wins": 39,
+        "losses": 21,
+        "winRate": 65,
+        "avgReturn": 1.311127400769019,
+        "profitFactor": 2.509491841845427,
+        "maxDrawdown": 25.478682082932245
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 75.93250444049733,
-          "entry": 7782,
-          "exit": 7828,
-          "horizon": 1,
-          "returnPct": 0.5911076843998941,
-          "favorablePct": 2.1202775636083304,
-          "adversePct": -3.1868414289385805,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -7468,6 +7455,19 @@
           "favorablePct": 2.218225419664277,
           "adversePct": -1.7026378896882521,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 57.78668002003004,
+          "entry": 8300,
+          "exit": 8399,
+          "horizon": 1,
+          "returnPct": 1.1927710843373518,
+          "favorablePct": 2.710843373493965,
+          "adversePct": -0.12048192771084709,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -7476,48 +7476,35 @@
       "name": "BAJAJ-AUTO",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 60,
         "wins": 31,
         "losses": 29,
         "winRate": 51.66666666666667,
-        "avgReturn": 0.055140828210227415,
-        "profitFactor": 1.060223387696441,
-        "maxDrawdown": 21.98654483017301
+        "avgReturn": 0.08172912935772247,
+        "profitFactor": 1.091932063439025,
+        "maxDrawdown": 21.98654483017298
       },
       "horizon3": {
         "signals": 59,
-        "wins": 30,
-        "losses": 29,
-        "winRate": 50.847457627118644,
-        "avgReturn": 0.21110889753747053,
-        "profitFactor": 1.1473483242881766,
-        "maxDrawdown": 35.14392605173323
+        "wins": 29,
+        "losses": 30,
+        "winRate": 49.152542372881356,
+        "avgReturn": 0.21274707437914378,
+        "profitFactor": 1.1519867735405322,
+        "maxDrawdown": 33.81987320312068
       },
       "horizon5": {
         "signals": 57,
-        "wins": 26,
-        "losses": 31,
-        "winRate": 45.614035087719294,
-        "avgReturn": 0.24963828630591028,
-        "profitFactor": 1.1436994729016847,
-        "maxDrawdown": 44.53341219183967
+        "wins": 25,
+        "losses": 32,
+        "winRate": 43.859649122807014,
+        "avgReturn": 0.25773358476685293,
+        "profitFactor": 1.1519008294248352,
+        "maxDrawdown": 43.18473285563165
       },
       "last20Signals": [
-        {
-          "date": "2026-11-06",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 62.44162775183456,
-          "entry": 10700,
-          "exit": 10979,
-          "horizon": 1,
-          "returnPct": 2.6074766355140166,
-          "favorablePct": 2.6074766355140166,
-          "adversePct": -0.8598130841121487,
-          "win": true
-        },
         {
           "date": "2026-11-09",
           "direction": "BULLISH",
@@ -7764,6 +7751,19 @@
           "favorablePct": 0.33474451117456727,
           "adversePct": -4.444444444444439,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 49.75938402309914,
+          "entry": 0,
+          "exit": 10489,
+          "horizon": 1,
+          "returnPct": null,
+          "favorablePct": 0,
+          "adversePct": 0,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -7772,48 +7772,35 @@
       "name": "TITAN",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 62,
         "wins": 27,
         "losses": 35,
         "winRate": 43.54838709677419,
-        "avgReturn": 0.2834347787691459,
-        "profitFactor": 1.3881179156663208,
-        "maxDrawdown": 18.409062107857256
+        "avgReturn": 0.2803919321526919,
+        "profitFactor": 1.3823580658034316,
+        "maxDrawdown": 18.7309282648801
       },
       "horizon3": {
         "signals": 60,
         "wins": 27,
         "losses": 33,
         "winRate": 45,
-        "avgReturn": 0.4573484176300823,
-        "profitFactor": 1.3844088254291935,
-        "maxDrawdown": 31.868068665974626
+        "avgReturn": 0.46996638597571994,
+        "profitFactor": 1.3992487098238953,
+        "maxDrawdown": 31.913783745230983
       },
       "horizon5": {
         "signals": 58,
         "wins": 28,
         "losses": 30,
         "winRate": 48.275862068965516,
-        "avgReturn": 0.4752820516032189,
-        "profitFactor": 1.285266308185681,
-        "maxDrawdown": 35.973493571351305
+        "avgReturn": 0.48355859039047155,
+        "profitFactor": 1.291682889896595,
+        "maxDrawdown": 36.6097722861529
       },
       "last20Signals": [
-        {
-          "date": "2026-11-04",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 57.0861782616719,
-          "entry": 4472,
-          "exit": 4834.60009765625,
-          "horizon": 1,
-          "returnPct": 8.10823116404853,
-          "favorablePct": 8.611361754388414,
-          "adversePct": -0.011180679785327552,
-          "win": true
-        },
         {
           "date": "2026-11-05",
           "direction": "BULLISH",
@@ -8060,6 +8047,19 @@
           "favorablePct": 0,
           "adversePct": -3.383035468110851,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 56.20825075240403,
+          "entry": 4791,
+          "exit": 4772.10009765625,
+          "horizon": 1,
+          "returnPct": -0.3944876298006661,
+          "favorablePct": 1.0227509914422894,
+          "adversePct": -0.8056793499530368,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -8068,33 +8068,33 @@
       "name": "TRENT",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 69,
-        "wins": 45,
+        "signals": 68,
+        "wins": 44,
         "losses": 24,
-        "winRate": 65.21739130434783,
-        "avgReturn": 0.2854071260432942,
-        "profitFactor": 1.3698656074590496,
-        "maxDrawdown": 21.702224938997897
+        "winRate": 64.70588235294117,
+        "avgReturn": 0.253075869017656,
+        "profitFactor": 1.323213651761943,
+        "maxDrawdown": 21.70222493899787
       },
       "horizon3": {
-        "signals": 69,
-        "wins": 45,
+        "signals": 68,
+        "wins": 44,
         "losses": 24,
-        "winRate": 65.21739130434783,
-        "avgReturn": 0.19590551467248046,
-        "profitFactor": 1.1408753429407699,
-        "maxDrawdown": 46.08815511984116
+        "winRate": 64.70588235294117,
+        "avgReturn": 0.16299065799023058,
+        "profitFactor": 1.1155076796835492,
+        "maxDrawdown": 46.08815511984115
       },
       "horizon5": {
         "signals": 67,
-        "wins": 44,
-        "losses": 23,
-        "winRate": 65.67164179104478,
-        "avgReturn": 0.16281658252594547,
-        "profitFactor": 1.084511151386268,
-        "maxDrawdown": 62.93312437579265
+        "wins": 43,
+        "losses": 24,
+        "winRate": 64.17910447761194,
+        "avgReturn": 0.03123212714516457,
+        "profitFactor": 1.01556136748573,
+        "maxDrawdown": 62.93312437579264
       },
       "last20Signals": [
         {
@@ -8364,48 +8364,35 @@
       "name": "ADANIENT",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 57,
         "wins": 29,
         "losses": 28,
         "winRate": 50.877192982456144,
-        "avgReturn": -0.21111415367418981,
-        "profitFactor": 0.841356745762688,
-        "maxDrawdown": 35.1722556178993
+        "avgReturn": -0.1981052205415018,
+        "profitFactor": 0.8511324024413501,
+        "maxDrawdown": 35.17225561789928
       },
       "horizon3": {
         "signals": 55,
-        "wins": 26,
-        "losses": 29,
-        "winRate": 47.27272727272727,
-        "avgReturn": -0.23452860575554926,
-        "profitFactor": 0.8902675877418013,
-        "maxDrawdown": 52.00769304713292
+        "wins": 27,
+        "losses": 28,
+        "winRate": 49.09090909090909,
+        "avgReturn": -0.0316572724479356,
+        "profitFactor": 0.9840416535194089,
+        "maxDrawdown": 47.581276143971294
       },
       "horizon5": {
         "signals": 53,
-        "wins": 26,
-        "losses": 27,
-        "winRate": 49.056603773584904,
-        "avgReturn": 0.06939810358424668,
-        "profitFactor": 1.032592213667675,
-        "maxDrawdown": 45.5710510694021
+        "wins": 27,
+        "losses": 26,
+        "winRate": 50.943396226415096,
+        "avgReturn": 0.3012202733564112,
+        "profitFactor": 1.151388668160842,
+        "maxDrawdown": 41.22320993561994
       },
       "last20Signals": [
-        {
-          "date": "2026-10-28",
-          "direction": "BEARISH",
-          "score": -8,
-          "rsi": 23.68767701893509,
-          "entry": 2480,
-          "exit": 2607.89990234375,
-          "horizon": 1,
-          "returnPct": -4.904325592742453,
-          "favorablePct": 1.5228406102955727,
-          "adversePct": -5.653202926863887,
-          "win": false
-        },
         {
           "date": "2026-10-29",
           "direction": "BEARISH",
@@ -8652,6 +8639,19 @@
           "favorablePct": 1.9238641015145275,
           "adversePct": -1.1394747976439912,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -8,
+          "rsi": 5.426974439667305,
+          "entry": 2490,
+          "exit": 2435.89990234375,
+          "horizon": 1,
+          "returnPct": 2.2209491286647953,
+          "favorablePct": 2.7566874452857215,
+          "adversePct": -0.012048701852862553,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -8660,23 +8660,23 @@
       "name": "ADANIPORTS",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 48,
-        "wins": 17,
+        "signals": 49,
+        "wins": 18,
         "losses": 31,
-        "winRate": 35.41666666666667,
-        "avgReturn": -0.6620872164149355,
-        "profitFactor": 0.43431497952516274,
+        "winRate": 36.734693877551024,
+        "avgReturn": -0.5956321545745701,
+        "profitFactor": 0.4804917444876711,
         "maxDrawdown": 30.365390074421516
       },
       "horizon3": {
-        "signals": 46,
-        "wins": 15,
+        "signals": 47,
+        "wins": 16,
         "losses": 31,
-        "winRate": 32.608695652173914,
-        "avgReturn": -0.8969364059235679,
-        "profitFactor": 0.4032419350342447,
+        "winRate": 34.04255319148936,
+        "avgReturn": -0.8211459944281806,
+        "profitFactor": 0.44179072281137016,
         "maxDrawdown": 34.930581706781716
       },
       "horizon5": {
@@ -8689,19 +8689,6 @@
         "maxDrawdown": 40.78255037486822
       },
       "last20Signals": [
-        {
-          "date": "2026-11-09",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 72.68065647367575,
-          "entry": 1942,
-          "exit": 1907,
-          "horizon": 1,
-          "returnPct": -1.8022657054582947,
-          "favorablePct": 1.9052523171987579,
-          "adversePct": -2.327494911013128,
-          "win": false
-        },
         {
           "date": "2026-11-11",
           "direction": "BULLISH",
@@ -8948,6 +8935,19 @@
           "favorablePct": 2.7808069792802703,
           "adversePct": -0.5486981259946733,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -4,
+          "rsi": 37.257566480633955,
+          "entry": 1878.5,
+          "exit": 1831,
+          "horizon": 1,
+          "returnPct": 2.594210813762965,
+          "favorablePct": 3.157605711147715,
+          "adversePct": -0.058521791882582,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -8956,48 +8956,35 @@
       "name": "ADANIGREEN",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 65,
         "wins": 28,
         "losses": 37,
         "winRate": 43.07692307692308,
-        "avgReturn": -0.07426635657058993,
-        "profitFactor": 0.9470584314008095,
-        "maxDrawdown": 44.253938845121276
+        "avgReturn": -0.06184038332225455,
+        "profitFactor": 0.9559164196678542,
+        "maxDrawdown": 44.25393884512131
       },
       "horizon3": {
         "signals": 63,
         "wins": 30,
         "losses": 33,
         "winRate": 47.61904761904761,
-        "avgReturn": -0.39922532184175036,
-        "profitFactor": 0.8186193617745,
-        "maxDrawdown": 61.371319028342874
+        "avgReturn": -0.4743005096626353,
+        "profitFactor": 0.7845103392830632,
+        "maxDrawdown": 61.37131902834284
       },
       "horizon5": {
         "signals": 61,
         "wins": 29,
         "losses": 32,
         "winRate": 47.540983606557376,
-        "avgReturn": -0.6423181190493201,
-        "profitFactor": 0.7424741678660797,
+        "avgReturn": -0.5869178423956025,
+        "profitFactor": 0.7646859067577275,
         "maxDrawdown": 66.02064255416593
       },
       "last20Signals": [
-        {
-          "date": "2026-11-13",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 68.9929205734713,
-          "entry": 1425.9000244140625,
-          "exit": 1406.5999755859375,
-          "horizon": 1,
-          "returnPct": -1.3535345043602098,
-          "favorablePct": 1.1291097068711675,
-          "adversePct": -3.2190212236600457,
-          "win": false
-        },
         {
           "date": "2026-11-16",
           "direction": "BULLISH",
@@ -9244,6 +9231,19 @@
           "favorablePct": 2.1317894893499334,
           "adversePct": -0.8805614420598573,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -8,
+          "rsi": 7.007707879864697,
+          "entry": 1150,
+          "exit": 1139,
+          "horizon": 1,
+          "returnPct": 0.9657594381035972,
+          "favorablePct": 1.3215859030837107,
+          "adversePct": -0.5018211267602712,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -9252,33 +9252,33 @@
       "name": "NTPC",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 64,
-        "wins": 31,
+        "signals": 63,
+        "wins": 30,
         "losses": 33,
-        "winRate": 48.4375,
-        "avgReturn": 0.020441088154288155,
-        "profitFactor": 1.0310670340596984,
-        "maxDrawdown": 18.01083290738786
+        "winRate": 47.61904761904761,
+        "avgReturn": -0.030321644231284042,
+        "profitFactor": 0.9546362335729013,
+        "maxDrawdown": 18.010832907387865
       },
       "horizon3": {
         "signals": 63,
-        "wins": 27,
-        "losses": 36,
-        "winRate": 42.857142857142854,
-        "avgReturn": -0.11192586078742876,
-        "profitFactor": 0.885125832654436,
-        "maxDrawdown": 37.762541574209365
+        "wins": 26,
+        "losses": 37,
+        "winRate": 41.269841269841265,
+        "avgReturn": -0.21640052309042326,
+        "profitFactor": 0.7857859786879184,
+        "maxDrawdown": 39.16909266759091
       },
       "horizon5": {
-        "signals": 62,
-        "wins": 37,
+        "signals": 61,
+        "wins": 36,
         "losses": 25,
-        "winRate": 59.67741935483871,
-        "avgReturn": 0.052969581696740056,
-        "profitFactor": 1.048305383985456,
-        "maxDrawdown": 40.75394834530263
+        "winRate": 59.01639344262295,
+        "avgReturn": -0.0035390530442906526,
+        "profitFactor": 0.996824630909833,
+        "maxDrawdown": 40.753948345302625
       },
       "last20Signals": [
         {
@@ -9548,48 +9548,35 @@
       "name": "POWERGRID",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 57,
-        "wins": 26,
-        "losses": 31,
-        "winRate": 45.614035087719294,
-        "avgReturn": -0.15860264572110064,
-        "profitFactor": 0.8141786652788786,
-        "maxDrawdown": 14.766642741118863
+        "wins": 25,
+        "losses": 32,
+        "winRate": 43.859649122807014,
+        "avgReturn": -0.21688168514672118,
+        "profitFactor": 0.7528026599711114,
+        "maxDrawdown": 14.800903629669698
       },
       "horizon3": {
-        "signals": 56,
-        "wins": 27,
+        "signals": 55,
+        "wins": 26,
         "losses": 29,
-        "winRate": 48.214285714285715,
-        "avgReturn": -0.25015676234168394,
-        "profitFactor": 0.7761473293053247,
-        "maxDrawdown": 25.701927930584954
+        "winRate": 47.27272727272727,
+        "avgReturn": -0.2998924120274791,
+        "profitFactor": 0.736433522447267,
+        "maxDrawdown": 25.701927930584965
       },
       "horizon5": {
-        "signals": 55,
-        "wins": 24,
+        "signals": 54,
+        "wins": 23,
         "losses": 31,
-        "winRate": 43.63636363636363,
-        "avgReturn": -0.340975152480824,
-        "profitFactor": 0.7354756218311896,
+        "winRate": 42.592592592592595,
+        "avgReturn": -0.37019484935706004,
+        "profitFactor": 0.718029021005308,
         "maxDrawdown": 31.857812836460838
       },
       "last20Signals": [
-        {
-          "date": "2026-10-30",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 75.6260692622078,
-          "entry": 260.04998779296875,
-          "exit": 267.70001220703125,
-          "horizon": 1,
-          "returnPct": 2.9417514990051963,
-          "favorablePct": 3.903105129981066,
-          "adversePct": -0.3076284678027452,
-          "win": true
-        },
         {
           "date": "2026-11-02",
           "direction": "BULLISH",
@@ -9836,6 +9823,19 @@
           "favorablePct": 0.8631967301925503,
           "adversePct": -1.895296708270755,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 53.06858688724525,
+          "entry": 268.6000061035156,
+          "exit": 264.95001220703125,
+          "horizon": 1,
+          "returnPct": -1.3588956863529233,
+          "favorablePct": 0.055842849246467985,
+          "adversePct": -2.6805703810209303,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -9844,48 +9844,35 @@
       "name": "ONGC",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 61,
         "wins": 31,
         "losses": 30,
         "winRate": 50.81967213114754,
-        "avgReturn": 0.0010979447035714743,
-        "profitFactor": 1.0022578311161563,
-        "maxDrawdown": 8.13232503358571
+        "avgReturn": 0.0034363628441234375,
+        "profitFactor": 1.0070665917241794,
+        "maxDrawdown": 8.132325033585728
       },
       "horizon3": {
         "signals": 59,
         "wins": 29,
         "losses": 30,
         "winRate": 49.152542372881356,
-        "avgReturn": -0.10151607946738106,
-        "profitFactor": 0.8492611491630163,
-        "maxDrawdown": 12.391395408328702
+        "avgReturn": -0.09326258451164862,
+        "profitFactor": 0.8615165706838576,
+        "maxDrawdown": 12.391395408328707
       },
       "horizon5": {
-        "signals": 58,
+        "signals": 57,
         "wins": 30,
-        "losses": 28,
-        "winRate": 51.724137931034484,
-        "avgReturn": -0.099643115406475,
-        "profitFactor": 0.876781384445545,
-        "maxDrawdown": 16.22186957009761
+        "losses": 27,
+        "winRate": 52.63157894736842,
+        "avgReturn": -0.07191751545025192,
+        "profitFactor": 0.9093533202538695,
+        "maxDrawdown": 16.221869570097606
       },
       "last20Signals": [
-        {
-          "date": "2026-11-11",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 61.87814461989067,
-          "entry": 235,
-          "exit": 224.5,
-          "horizon": 1,
-          "returnPct": -4.468085106382979,
-          "favorablePct": 0.42553191489360653,
-          "adversePct": -4.6765980821974695,
-          "win": false
-        },
         {
           "date": "2026-11-12",
           "direction": "BULLISH",
@@ -10132,6 +10119,19 @@
           "favorablePct": 0.6421990350845785,
           "adversePct": -0.46275486840315905,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -6,
+          "rsi": 43.36281802171624,
+          "entry": 219.75,
+          "exit": 218.02000427246094,
+          "horizon": 1,
+          "returnPct": 0.7935032077960535,
+          "favorablePct": 1.239289814642186,
+          "adversePct": 0,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -10140,48 +10140,35 @@
       "name": "COALINDIA",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 64,
         "wins": 29,
         "losses": 35,
         "winRate": 45.3125,
-        "avgReturn": -0.10581431514209211,
-        "profitFactor": 0.8540371812235871,
-        "maxDrawdown": 16.95468851982063
+        "avgReturn": -0.11848713716066342,
+        "profitFactor": 0.8365559848353811,
+        "maxDrawdown": 16.954688519820646
       },
       "horizon3": {
         "signals": 63,
-        "wins": 32,
-        "losses": 31,
-        "winRate": 50.79365079365079,
-        "avgReturn": -0.26959830084045755,
-        "profitFactor": 0.7318768655720859,
-        "maxDrawdown": 27.88289538895109
+        "wins": 31,
+        "losses": 32,
+        "winRate": 49.2063492063492,
+        "avgReturn": -0.2904307096446607,
+        "profitFactor": 0.713436065358875,
+        "maxDrawdown": 27.882895388951074
       },
       "horizon5": {
         "signals": 61,
-        "wins": 26,
-        "losses": 35,
-        "winRate": 42.62295081967213,
-        "avgReturn": -0.41898436178593357,
-        "profitFactor": 0.6456499691553215,
-        "maxDrawdown": 36.505936819436194
+        "wins": 27,
+        "losses": 34,
+        "winRate": 44.26229508196721,
+        "avgReturn": -0.35079253359664586,
+        "profitFactor": 0.6901093929137547,
+        "maxDrawdown": 34.491371141887406
       },
       "last20Signals": [
-        {
-          "date": "2026-11-09",
-          "direction": "BEARISH",
-          "score": -4,
-          "rsi": 39.7496977342069,
-          "entry": 403,
-          "exit": 406.29998779296875,
-          "horizon": 1,
-          "returnPct": -0.8122047482438721,
-          "favorablePct": 1.1165505816908672,
-          "adversePct": -1.273888302676951,
-          "win": false
-        },
         {
           "date": "2026-11-11",
           "direction": "BEARISH",
@@ -10428,6 +10415,19 @@
           "favorablePct": 0.22106790728624315,
           "adversePct": -1.5834457624172793,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -4,
+          "rsi": 58.85979761501712,
+          "entry": 389,
+          "exit": 387.29998779296875,
+          "horizon": 1,
+          "returnPct": 0.4389393908114325,
+          "favorablePct": 1.1571999345445283,
+          "adversePct": 0,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -10436,48 +10436,35 @@
       "name": "TATASTEEL",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 67,
-        "wins": 28,
-        "losses": 39,
-        "winRate": 41.7910447761194,
-        "avgReturn": -0.27587097501964813,
-        "profitFactor": 0.7260931847260494,
-        "maxDrawdown": 29.25914202757585
+        "wins": 29,
+        "losses": 38,
+        "winRate": 43.28358208955223,
+        "avgReturn": -0.27117958793678004,
+        "profitFactor": 0.7300873861130117,
+        "maxDrawdown": 29.259142027575823
       },
       "horizon3": {
         "signals": 65,
-        "wins": 30,
-        "losses": 35,
-        "winRate": 46.15384615384615,
-        "avgReturn": -0.5241608469562388,
-        "profitFactor": 0.6689436657082454,
-        "maxDrawdown": 41.32460451506894
+        "wins": 29,
+        "losses": 36,
+        "winRate": 44.61538461538462,
+        "avgReturn": -0.553622993677719,
+        "profitFactor": 0.6528794407771684,
+        "maxDrawdown": 41.32460451506896
       },
       "horizon5": {
         "signals": 63,
         "wins": 26,
         "losses": 37,
         "winRate": 41.269841269841265,
-        "avgReturn": -1.516516493681935,
-        "profitFactor": 0.3801679782496758,
+        "avgReturn": -1.5026098604843927,
+        "profitFactor": 0.3858519102124895,
         "maxDrawdown": 68.58678208014449
       },
       "last20Signals": [
-        {
-          "date": "2026-11-13",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 69.48521194398454,
-          "entry": 187,
-          "exit": 182.25999450683594,
-          "horizon": 1,
-          "returnPct": -2.534762295809656,
-          "favorablePct": 0.764701965658432,
-          "adversePct": -3.021387110419449,
-          "win": false
-        },
         {
           "date": "2026-11-16",
           "direction": "BULLISH",
@@ -10724,6 +10711,19 @@
           "favorablePct": 1.4504578733874451,
           "adversePct": -0.4356310428827448,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -6,
+          "rsi": 45.850623457501435,
+          "entry": 162,
+          "exit": 161.75999450683594,
+          "horizon": 1,
+          "returnPct": 0.14837135343368502,
+          "favorablePct": 1.4084507042253502,
+          "adversePct": -0.7960826867503323,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -10732,33 +10732,33 @@
       "name": "JSWSTEEL",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 58,
-        "wins": 23,
+        "signals": 57,
+        "wins": 22,
         "losses": 35,
-        "winRate": 39.6551724137931,
-        "avgReturn": -0.29819111760250344,
-        "profitFactor": 0.6777072668334768,
-        "maxDrawdown": 17.390469211484618
+        "winRate": 38.59649122807017,
+        "avgReturn": -0.3146432184472717,
+        "profitFactor": 0.6657887624116311,
+        "maxDrawdown": 17.39046921148464
       },
       "horizon3": {
         "signals": 57,
         "wins": 20,
         "losses": 37,
         "winRate": 35.08771929824561,
-        "avgReturn": -0.4042468331231061,
-        "profitFactor": 0.6779492437496965,
-        "maxDrawdown": 25.798784355692234
+        "avgReturn": -0.3928627723451542,
+        "profitFactor": 0.6841540583630286,
+        "maxDrawdown": 26.50653114264544
       },
       "horizon5": {
         "signals": 55,
         "wins": 19,
         "losses": 36,
         "winRate": 34.54545454545455,
-        "avgReturn": -0.558992014994402,
-        "profitFactor": 0.6501556676295694,
-        "maxDrawdown": 31.739167401915303
+        "avgReturn": -0.5632825657948765,
+        "profitFactor": 0.6484145223097382,
+        "maxDrawdown": 32.904325229724925
       },
       "last20Signals": [
         {
@@ -11028,48 +11028,35 @@
       "name": "HINDALCO",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 59,
-        "wins": 29,
-        "losses": 30,
-        "winRate": 49.152542372881356,
-        "avgReturn": -0.2691509522638107,
-        "profitFactor": 0.7317104549176053,
-        "maxDrawdown": 24.395215051427964
+        "wins": 30,
+        "losses": 29,
+        "winRate": 50.847457627118644,
+        "avgReturn": -0.2048706912258946,
+        "profitFactor": 0.7859419702811143,
+        "maxDrawdown": 24.39521505142799
       },
       "horizon3": {
         "signals": 57,
         "wins": 26,
         "losses": 31,
         "winRate": 45.614035087719294,
-        "avgReturn": -0.06647948494679366,
-        "profitFactor": 0.9425917440116065,
-        "maxDrawdown": 29.355727104651553
+        "avgReturn": -0.06241286233810765,
+        "profitFactor": 0.9459135328166838,
+        "maxDrawdown": 31.68850113043166
       },
       "horizon5": {
         "signals": 55,
-        "wins": 27,
-        "losses": 28,
-        "winRate": 49.09090909090909,
-        "avgReturn": -0.12252268632596526,
-        "profitFactor": 0.9201154462457108,
-        "maxDrawdown": 41.50787934579053
+        "wins": 28,
+        "losses": 27,
+        "winRate": 50.90909090909091,
+        "avgReturn": -0.037121520873579596,
+        "profitFactor": 0.9745666674763178,
+        "maxDrawdown": 41.50787934579051
       },
       "last20Signals": [
-        {
-          "date": "2026-11-03",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 58.87592621196739,
-          "entry": 917.9000244140625,
-          "exit": 935.7999877929688,
-          "horizon": 1,
-          "returnPct": 1.9500994555842421,
-          "favorablePct": 1.9500994555842421,
-          "adversePct": -1.536118994015112,
-          "win": true
-        },
         {
           "date": "2026-11-05",
           "direction": "BULLISH",
@@ -11316,6 +11303,19 @@
           "favorablePct": 0.11001100110010764,
           "adversePct": -2.213623052479352,
           "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 57.81501649502867,
+          "entry": 919.8499755859375,
+          "exit": 929.7000122070312,
+          "horizon": 1,
+          "returnPct": 1.0708307748575452,
+          "favorablePct": 1.5980880140446185,
+          "adversePct": -0.934932414436318,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -11324,48 +11324,35 @@
       "name": "SUNPHARMA",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 67,
-        "wins": 36,
+        "signals": 68,
+        "wins": 37,
         "losses": 31,
-        "winRate": 53.73134328358209,
-        "avgReturn": 0.2827634819439705,
-        "profitFactor": 1.6328926540098831,
+        "winRate": 54.41176470588235,
+        "avgReturn": 0.32628012576605026,
+        "profitFactor": 1.7411932660375389,
         "maxDrawdown": 7.113345675339378
       },
       "horizon3": {
-        "signals": 65,
-        "wins": 40,
+        "signals": 66,
+        "wins": 41,
         "losses": 25,
-        "winRate": 61.53846153846154,
-        "avgReturn": 0.5900855765221938,
-        "profitFactor": 2.2444384313527594,
+        "winRate": 62.121212121212125,
+        "avgReturn": 0.7039521949165278,
+        "profitFactor": 2.507412671676244,
         "maxDrawdown": 7.651712933495225
       },
       "horizon5": {
-        "signals": 63,
-        "wins": 41,
+        "signals": 64,
+        "wins": 42,
         "losses": 22,
-        "winRate": 65.07936507936508,
-        "avgReturn": 0.7424765275566433,
-        "profitFactor": 2.318653630818676,
+        "winRate": 65.625,
+        "avgReturn": 0.8484828800023667,
+        "profitFactor": 2.5308425140390445,
         "maxDrawdown": 10.241605235283505
       },
       "last20Signals": [
-        {
-          "date": "2026-11-12",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 86.86683847370763,
-          "entry": 1891.0999755859375,
-          "exit": 1880,
-          "horizon": 1,
-          "returnPct": -0.5869586869672649,
-          "favorablePct": 1.2638160183285674,
-          "adversePct": -1.1263247333717974,
-          "win": false
-        },
         {
           "date": "2026-11-13",
           "direction": "BULLISH",
@@ -11612,6 +11599,19 @@
           "favorablePct": 5.074398379377243,
           "adversePct": 0,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 66.13301462739969,
+          "entry": 2005,
+          "exit": 2070,
+          "horizon": 1,
+          "returnPct": 3.2418952618453956,
+          "favorablePct": 3.4314238817019893,
+          "adversePct": -1.3715710723191998,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -11620,23 +11620,23 @@
       "name": "CIPLA",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 69,
-        "wins": 41,
-        "losses": 28,
-        "winRate": 59.42028985507246,
-        "avgReturn": 0.30313740255485067,
-        "profitFactor": 1.7447398767775846,
-        "maxDrawdown": 9.25463659518931
+        "wins": 42,
+        "losses": 27,
+        "winRate": 60.86956521739131,
+        "avgReturn": 0.3185428322274795,
+        "profitFactor": 1.7955536583746348,
+        "maxDrawdown": 9.254636595189318
       },
       "horizon3": {
         "signals": 67,
         "wins": 43,
         "losses": 24,
         "winRate": 64.17910447761194,
-        "avgReturn": 0.5428975565751895,
-        "profitFactor": 2.0646905507450817,
+        "avgReturn": 0.585148567783237,
+        "profitFactor": 2.1475501102472667,
         "maxDrawdown": 13.615745164752843
       },
       "horizon5": {
@@ -11644,24 +11644,11 @@
         "wins": 46,
         "losses": 19,
         "winRate": 70.76923076923077,
-        "avgReturn": 0.8702828418423656,
-        "profitFactor": 2.5130597801816155,
-        "maxDrawdown": 17.127273166866836
+        "avgReturn": 0.8964412014374642,
+        "profitFactor": 2.5585382843137707,
+        "maxDrawdown": 17.12727316686682
       },
       "last20Signals": [
-        {
-          "date": "2026-11-13",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 77.60346603489543,
-          "entry": 1407,
-          "exit": 1394.5,
-          "horizon": 1,
-          "returnPct": -0.8884150675195435,
-          "favorablePct": 0.8315530328269372,
-          "adversePct": -1.279317697228144,
-          "win": false
-        },
         {
           "date": "2026-11-16",
           "direction": "BULLISH",
@@ -11908,6 +11895,19 @@
           "favorablePct": 1.4370828590645646,
           "adversePct": -0.735097720923017,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 77.50758919820098,
+          "entry": 1520.0999755859375,
+          "exit": 1529.300048828125,
+          "horizon": 1,
+          "returnPct": 0.6052281685381411,
+          "favorablePct": 1.0328316225474365,
+          "adversePct": -1.3946418993726506,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -11916,33 +11916,33 @@
       "name": "DRREDDY",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 66,
+        "signals": 65,
         "wins": 35,
-        "losses": 31,
-        "winRate": 53.03030303030303,
-        "avgReturn": 0.10703696650846477,
-        "profitFactor": 1.154813932823529,
-        "maxDrawdown": 13.751797139967328
+        "losses": 30,
+        "winRate": 53.84615384615385,
+        "avgReturn": 0.1253625620838751,
+        "profitFactor": 1.1829178567997278,
+        "maxDrawdown": 13.751797139967309
       },
       "horizon3": {
         "signals": 65,
         "wins": 38,
         "losses": 27,
         "winRate": 58.46153846153847,
-        "avgReturn": 0.3470264725672594,
-        "profitFactor": 1.4001487315260455,
-        "maxDrawdown": 19.77307106094962
+        "avgReturn": -1.1245938808883442,
+        "profitFactor": 0.5191709103780852,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 63,
         "wins": 39,
         "losses": 24,
         "winRate": 61.904761904761905,
-        "avgReturn": 0.7760064381080881,
-        "profitFactor": 1.8324026692623543,
-        "maxDrawdown": 26.561809129664105
+        "avgReturn": -0.7868990335478633,
+        "profitFactor": 0.6846291132838678,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -12212,14 +12212,14 @@
       "name": "BEL",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 68,
-        "wins": 40,
-        "losses": 28,
-        "winRate": 58.82352941176471,
-        "avgReturn": 0.2663573535508994,
-        "profitFactor": 1.482270592255903,
+        "wins": 41,
+        "losses": 27,
+        "winRate": 60.29411764705882,
+        "avgReturn": 0.2778595078190552,
+        "profitFactor": 1.505548491771148,
         "maxDrawdown": 8.89329975376903
       },
       "horizon3": {
@@ -12227,33 +12227,20 @@
         "wins": 40,
         "losses": 26,
         "winRate": 60.60606060606061,
-        "avgReturn": 0.44108372017435765,
-        "profitFactor": 1.525012449968304,
-        "maxDrawdown": 16.860031196433106
+        "avgReturn": 0.46780652081968,
+        "profitFactor": 1.556820023893883,
+        "maxDrawdown": 16.860031196433113
       },
       "horizon5": {
         "signals": 64,
-        "wins": 38,
-        "losses": 26,
-        "winRate": 59.375,
-        "avgReturn": 0.729115930244026,
-        "profitFactor": 1.8035139488104248,
-        "maxDrawdown": 28.057085547792564
+        "wins": 39,
+        "losses": 25,
+        "winRate": 60.9375,
+        "avgReturn": 0.8265537609788456,
+        "profitFactor": 1.9343385879401087,
+        "maxDrawdown": 28.05708554779256
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 79.95374128531462,
-          "entry": 400.8500061035156,
-          "exit": 399.54998779296875,
-          "horizon": 1,
-          "returnPct": -0.32431540245783097,
-          "favorablePct": 0.7234611082269637,
-          "adversePct": -1.010357552420993,
-          "win": false
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -12500,6 +12487,19 @@
           "favorablePct": 1.656412659465345,
           "adversePct": -0.9228570374249068,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 72.033884357756,
+          "entry": 425,
+          "exit": 427.54998779296875,
+          "horizon": 1,
+          "returnPct": 0.5999971277573568,
+          "favorablePct": 0.7999985638786677,
+          "adversePct": -1.4823500689338243,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -12508,32 +12508,32 @@
       "name": "BHEL",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 60,
-        "wins": 23,
+        "signals": 59,
+        "wins": 22,
         "losses": 37,
-        "winRate": 38.333333333333336,
-        "avgReturn": -0.8389149625369934,
-        "profitFactor": 0.4932666611617516,
-        "maxDrawdown": 45.19430059516206
+        "winRate": 37.28813559322034,
+        "avgReturn": -0.9178083075634953,
+        "profitFactor": 0.4548521752586104,
+        "maxDrawdown": 45.19430059516208
       },
       "horizon3": {
-        "signals": 59,
-        "wins": 17,
+        "signals": 58,
+        "wins": 16,
         "losses": 42,
-        "winRate": 28.8135593220339,
-        "avgReturn": -1.9410992981229866,
-        "profitFactor": 0.2244016704204518,
-        "maxDrawdown": 71.40233836521305
+        "winRate": 27.586206896551722,
+        "avgReturn": -2.076241143373929,
+        "profitFactor": 0.18446446839917188,
+        "maxDrawdown": 71.40233836521307
       },
       "horizon5": {
         "signals": 58,
         "wins": 17,
         "losses": 41,
         "winRate": 29.310344827586203,
-        "avgReturn": -2.6719482267872117,
-        "profitFactor": 0.15989083133692147,
+        "avgReturn": -2.6808539225010333,
+        "profitFactor": 0.1570907184651611,
         "maxDrawdown": 80.58386931920649
       },
       "last20Signals": [
@@ -12804,48 +12804,35 @@
       "name": "HAL",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 60,
         "wins": 27,
         "losses": 33,
         "winRate": 45,
-        "avgReturn": -0.2427664692149941,
-        "profitFactor": 0.7596061197923903,
-        "maxDrawdown": 26.635039334206812
+        "avgReturn": -0.24317651998589115,
+        "profitFactor": 0.7592000765022404,
+        "maxDrawdown": 26.635039334206805
       },
       "horizon3": {
         "signals": 58,
-        "wins": 23,
-        "losses": 35,
-        "winRate": 39.6551724137931,
-        "avgReturn": -0.9750673413100405,
-        "profitFactor": 0.4796342682448114,
-        "maxDrawdown": 55.87751848017785
+        "wins": 24,
+        "losses": 34,
+        "winRate": 41.37931034482759,
+        "avgReturn": -0.9322002616082511,
+        "profitFactor": 0.4952940859946325,
+        "maxDrawdown": 55.84165336757623
       },
       "horizon5": {
         "signals": 56,
-        "wins": 18,
-        "losses": 38,
-        "winRate": 32.142857142857146,
-        "avgReturn": -1.6753180973081896,
-        "profitFactor": 0.3408855685155267,
-        "maxDrawdown": 70.72919539679083
+        "wins": 19,
+        "losses": 37,
+        "winRate": 33.92857142857143,
+        "avgReturn": -1.629085901200433,
+        "profitFactor": 0.3499546525409422,
+        "maxDrawdown": 70.1327574240135
       },
       "last20Signals": [
-        {
-          "date": "2026-11-12",
-          "direction": "BULLISH",
-          "score": 4,
-          "rsi": 56.43363270901229,
-          "entry": 4962,
-          "exit": 4809.7998046875,
-          "horizon": 1,
-          "returnPct": -3.067315504081014,
-          "favorablePct": 1.1265599021311967,
-          "adversePct": -4.542521208056227,
-          "win": false
-        },
         {
           "date": "2026-11-16",
           "direction": "BEARISH",
@@ -13092,6 +13079,19 @@
           "favorablePct": 0.7090909090909037,
           "adversePct": -1.9181818181818189,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 87.50132727169638,
+          "entry": 5499,
+          "exit": 5522,
+          "horizon": 1,
+          "returnPct": 0.41825786506637375,
+          "favorablePct": 1.236588470631017,
+          "adversePct": -1.9003455173667971,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -13100,48 +13100,35 @@
       "name": "DLF",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 71,
-        "wins": 42,
-        "losses": 29,
-        "winRate": 59.154929577464785,
-        "avgReturn": 0.265793914786699,
-        "profitFactor": 1.34898290925947,
-        "maxDrawdown": 27.45422650867554
+        "wins": 43,
+        "losses": 28,
+        "winRate": 60.56338028169014,
+        "avgReturn": 0.2902283648734226,
+        "profitFactor": 1.3936017312308968,
+        "maxDrawdown": 27.454226508675504
       },
       "horizon3": {
         "signals": 69,
         "wins": 34,
         "losses": 35,
         "winRate": 49.275362318840585,
-        "avgReturn": 0.10993086098406576,
-        "profitFactor": 1.0867148327423826,
+        "avgReturn": 0.1369650374498425,
+        "profitFactor": 1.1080397279499046,
         "maxDrawdown": 47.54834690645881
       },
       "horizon5": {
         "signals": 67,
-        "wins": 32,
-        "losses": 35,
-        "winRate": 47.76119402985074,
-        "avgReturn": 0.09788658827970324,
-        "profitFactor": 1.0619830402615185,
-        "maxDrawdown": 58.83647593937159
+        "wins": 33,
+        "losses": 34,
+        "winRate": 49.25373134328358,
+        "avgReturn": 0.13128386833313418,
+        "profitFactor": 1.0848141637974689,
+        "maxDrawdown": 58.23353876188474
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 81.29807623709362,
-          "entry": 762.7999877929688,
-          "exit": 765.9500122070312,
-          "horizon": 1,
-          "returnPct": 0.4129554882632558,
-          "favorablePct": 1.4223960139913672,
-          "adversePct": -1.815675905555536,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -13388,6 +13375,19 @@
           "favorablePct": 1.4790283830993456,
           "adversePct": -1.0796335849065475,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 52.79961676106743,
+          "entry": 802,
+          "exit": 802.0999755859375,
+          "horizon": 1,
+          "returnPct": 0.012465783782733553,
+          "favorablePct": 1.3092269326683281,
+          "adversePct": -1.0910224438902771,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -13396,48 +13396,35 @@
       "name": "APOLLOHOSP",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 68,
-        "wins": 31,
-        "losses": 37,
-        "winRate": 45.588235294117645,
-        "avgReturn": 0.14211160318537464,
-        "profitFactor": 1.189043549735685,
-        "maxDrawdown": 14.827523269349374
+        "wins": 32,
+        "losses": 36,
+        "winRate": 47.05882352941176,
+        "avgReturn": 0.16911646135386998,
+        "profitFactor": 1.2272029536686095,
+        "maxDrawdown": 14.82752326934936
       },
       "horizon3": {
         "signals": 66,
         "wins": 33,
         "losses": 33,
         "winRate": 50,
-        "avgReturn": -0.10102143538285253,
-        "profitFactor": 0.9251838212209545,
+        "avgReturn": -0.053713494642356384,
+        "profitFactor": 0.9602199433934001,
         "maxDrawdown": 42.01933959398069
       },
       "horizon5": {
         "signals": 64,
-        "wins": 36,
-        "losses": 28,
-        "winRate": 56.25,
-        "avgReturn": -0.16145062151384648,
-        "profitFactor": 0.9044710515226736,
-        "maxDrawdown": 52.85108623081866
+        "wins": 37,
+        "losses": 27,
+        "winRate": 57.8125,
+        "avgReturn": -0.09499459752782274,
+        "profitFactor": 0.9430453488448425,
+        "maxDrawdown": 52.851086230818645
       },
       "last20Signals": [
-        {
-          "date": "2026-11-16",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 75.2858958068615,
-          "entry": 8565,
-          "exit": 8712.5,
-          "horizon": 1,
-          "returnPct": 1.722124927028612,
-          "favorablePct": 2.965557501459437,
-          "adversePct": -0.3561004086398145,
-          "win": true
-        },
         {
           "date": "2026-11-17",
           "direction": "BULLISH",
@@ -13684,6 +13671,19 @@
           "favorablePct": 2.8486077029766355,
           "adversePct": -0.21871332550944533,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 59.38461538461538,
+          "entry": 9488.5,
+          "exit": 9615,
+          "horizon": 1,
+          "returnPct": 1.3331928123518022,
+          "favorablePct": 1.6493650208146748,
+          "adversePct": -0.39521526057859635,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -13692,48 +13692,35 @@
       "name": "MAXHEALTH",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 67,
-        "wins": 38,
-        "losses": 29,
-        "winRate": 56.71641791044776,
-        "avgReturn": 0.6314480651511102,
-        "profitFactor": 1.7814808653827383,
-        "maxDrawdown": 16.795637350238454
+        "wins": 36,
+        "losses": 31,
+        "winRate": 53.73134328358209,
+        "avgReturn": -0.8941099076295445,
+        "profitFactor": 0.6113498484562165,
+        "maxDrawdown": 100
       },
       "horizon3": {
-        "signals": 66,
-        "wins": 40,
+        "signals": 65,
+        "wins": 39,
         "losses": 26,
-        "winRate": 60.60606060606061,
-        "avgReturn": 0.7743616291240034,
-        "profitFactor": 1.4857367377432582,
-        "maxDrawdown": 37.20282199549864
+        "winRate": 60,
+        "avgReturn": -0.7476686644680949,
+        "profitFactor": 0.7604634629479062,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 64,
-        "wins": 40,
-        "losses": 24,
-        "winRate": 62.5,
-        "avgReturn": 1.0864038616493004,
-        "profitFactor": 1.495150471673381,
-        "maxDrawdown": 49.394410724195
+        "wins": 39,
+        "losses": 25,
+        "winRate": 60.9375,
+        "avgReturn": -0.4506851197139017,
+        "profitFactor": 0.8800280780037282,
+        "maxDrawdown": 100
       },
       "last20Signals": [
-        {
-          "date": "2026-11-13",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 87.58721909180365,
-          "entry": 947,
-          "exit": 1009.9000244140625,
-          "horizon": 1,
-          "returnPct": 6.642030033163948,
-          "favorablePct": 6.642030033163948,
-          "adversePct": -0.98204728542437,
-          "win": true
-        },
         {
           "date": "2026-11-16",
           "direction": "BULLISH",
@@ -13974,12 +13961,25 @@
           "score": 4,
           "rsi": 50.19676980468202,
           "entry": 1081.9000244140625,
-          "exit": 1096.4000244140625,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 1.3402347419164684,
-          "favorablePct": 2.5787987600030426,
-          "adversePct": -0.027733507843064054,
-          "win": true
+          "returnPct": -100,
+          "favorablePct": 1.9502703678526023,
+          "adversePct": -100,
+          "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 6,
+          "rsi": 51.02128660275226,
+          "entry": 0,
+          "exit": 1121.0999755859375,
+          "horizon": 1,
+          "returnPct": null,
+          "favorablePct": 0,
+          "adversePct": 0,
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -13988,48 +13988,35 @@
       "name": "SBILIFE",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 60,
         "wins": 29,
         "losses": 31,
         "winRate": 48.333333333333336,
-        "avgReturn": -0.09002195948638606,
-        "profitFactor": 0.8751350612417856,
-        "maxDrawdown": 20.39381630485326
+        "avgReturn": -1.7318816711054419,
+        "profitFactor": 0.26702592814650983,
+        "maxDrawdown": 100
       },
       "horizon3": {
-        "signals": 59,
-        "wins": 31,
+        "signals": 58,
+        "wins": 30,
         "losses": 28,
-        "winRate": 52.54237288135594,
-        "avgReturn": -0.04178691927403669,
-        "profitFactor": 0.9628085978512657,
+        "winRate": 51.724137931034484,
+        "avgReturn": -0.06231936766873544,
+        "profitFactor": 0.9454743040087314,
         "maxDrawdown": 29.684281895069898
       },
       "horizon5": {
-        "signals": 59,
-        "wins": 32,
+        "signals": 58,
+        "wins": 31,
         "losses": 27,
-        "winRate": 54.23728813559322,
-        "avgReturn": -0.2595284758076747,
-        "profitFactor": 0.8170120138531765,
-        "maxDrawdown": 40.77917787917091
+        "winRate": 53.44827586206896,
+        "avgReturn": -2.024099197887781,
+        "profitFactor": 0.35989388663874067,
+        "maxDrawdown": 100
       },
       "last20Signals": [
-        {
-          "date": "2026-11-09",
-          "direction": "BULLISH",
-          "score": 8,
-          "rsi": 76.72270622979812,
-          "entry": 1763,
-          "exit": 1767,
-          "horizon": 1,
-          "returnPct": 0.22688598979012653,
-          "favorablePct": 2.098695405558715,
-          "adversePct": -1.8718094157685772,
-          "win": true
-        },
         {
           "date": "2026-11-11",
           "direction": "BULLISH",
@@ -14270,11 +14257,24 @@
           "score": -4,
           "rsi": 40.9028036269133,
           "entry": 1799,
-          "exit": 1813,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.7722007722007707,
+          "returnPct": null,
           "favorablePct": 1.7418872117778372,
-          "adversePct": -1.2027032852124697,
+          "adversePct": -0.5252972076306373,
+          "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BEARISH",
+          "score": -4,
+          "rsi": 42.589917864488406,
+          "entry": 0,
+          "exit": 1816,
+          "horizon": 1,
+          "returnPct": -100,
+          "favorablePct": 0,
+          "adversePct": -100,
           "win": false
         }
       ],
@@ -14284,14 +14284,14 @@
       "name": "HDFCLIFE",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
-        "signals": 60,
-        "wins": 27,
+        "signals": 61,
+        "wins": 28,
         "losses": 33,
-        "winRate": 45,
-        "avgReturn": -0.4457252371125345,
-        "profitFactor": 0.6269993941434032,
+        "winRate": 45.90163934426229,
+        "avgReturn": -0.4368011911944814,
+        "profitFactor": 0.6283751805408515,
         "maxDrawdown": 32.84092668213866
       },
       "horizon3": {
@@ -14313,19 +14313,6 @@
         "maxDrawdown": 80.07769988288183
       },
       "last20Signals": [
-        {
-          "date": "2026-11-05",
-          "direction": "BEARISH",
-          "score": -4,
-          "rsi": 42.03999289957356,
-          "entry": 537.7999877929688,
-          "exit": 565.2999877929688,
-          "horizon": 1,
-          "returnPct": -4.864673729671365,
-          "favorablePct": 0.29839156089384034,
-          "adversePct": -4.864673729671365,
-          "win": false
-        },
         {
           "date": "2026-11-06",
           "direction": "BULLISH",
@@ -14572,6 +14559,19 @@
           "favorablePct": 3.8215508766045847,
           "adversePct": -0.4461320562394788,
           "win": true
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 8,
+          "rsi": 61.20017339717989,
+          "entry": 608.2999877929688,
+          "exit": 608.9000244140625,
+          "horizon": 1,
+          "returnPct": 0.09864156388870171,
+          "favorablePct": 1.3809016246308703,
+          "adversePct": -1.6603609713329415,
+          "win": true
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -14580,48 +14580,35 @@
       "name": "TATACONSUM",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
-      "lastDate": "2026-12-15",
+      "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 66,
-        "wins": 45,
-        "losses": 21,
-        "winRate": 68.18181818181817,
-        "avgReturn": 0.4855371569537658,
-        "profitFactor": 1.9192703812669991,
-        "maxDrawdown": 13.421238996907139
+        "wins": 44,
+        "losses": 22,
+        "winRate": 66.66666666666666,
+        "avgReturn": -1.0474919507916354,
+        "profitFactor": 0.48397963425595747,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 64,
-        "wins": 43,
-        "losses": 21,
-        "winRate": 67.1875,
-        "avgReturn": 0.9219678418392393,
-        "profitFactor": 2.2172299686451993,
-        "maxDrawdown": 22.18389553767361
+        "wins": 42,
+        "losses": 22,
+        "winRate": 65.625,
+        "avgReturn": -0.657219556670929,
+        "profitFactor": 0.7167072958026037,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 62,
-        "wins": 41,
-        "losses": 21,
-        "winRate": 66.12903225806451,
-        "avgReturn": 1.2618218643833998,
-        "profitFactor": 2.4203094371185343,
-        "maxDrawdown": 30.57189191434019
+        "wins": 39,
+        "losses": 23,
+        "winRate": 62.903225806451616,
+        "avgReturn": -0.4569199513174493,
+        "profitFactor": 0.8182399886166278,
+        "maxDrawdown": 100
       },
       "last20Signals": [
-        {
-          "date": "2026-11-11",
-          "direction": "BULLISH",
-          "score": 6,
-          "rsi": 78.12647689147391,
-          "entry": 1097.5,
-          "exit": 1085.300048828125,
-          "horizon": 1,
-          "returnPct": -1.1116128630410005,
-          "favorablePct": 0.218681040005686,
-          "adversePct": -1.8314328552107018,
-          "win": false
-        },
         {
           "date": "2026-11-12",
           "direction": "BULLISH",
@@ -14862,11 +14849,24 @@
           "score": 6,
           "rsi": 48.29623832035524,
           "entry": 1154.5999755859375,
-          "exit": 1144.4000244140625,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.8834186200895044,
+          "returnPct": -100,
           "favorablePct": 1.0046748511362669,
-          "adversePct": -1.212541165427905,
+          "adversePct": -100,
+          "win": false
+        },
+        {
+          "date": "2026-12-15",
+          "direction": "BULLISH",
+          "score": 4,
+          "rsi": 52.04196580113764,
+          "entry": 0,
+          "exit": 1147.9000244140625,
+          "horizon": 1,
+          "returnPct": null,
+          "favorablePct": 0,
+          "adversePct": 0,
           "win": false
         }
       ],
@@ -14880,13 +14880,13 @@
   ],
   "aggregate": {
     "horizon1": {
-      "signals": 1000,
-      "wins": 516,
-      "losses": 484,
-      "winRate": 51.6,
-      "avgReturn": 0.14033231847413127,
-      "profitFactor": 1.1874498606079082,
-      "maxDrawdown": 52.46410694585163
+      "signals": 992,
+      "wins": 510,
+      "losses": 482,
+      "winRate": 51.41129032258065,
+      "avgReturn": -0.5709881141199835,
+      "profitFactor": 0.6030521297443676,
+      "maxDrawdown": 100
     },
     "note": "Aggregate is descriptive only; per-instrument reports contain the full test. Invalid incomplete-horizon rows are excluded."
   }
