@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T06:02:00.055Z",
+  "generatedAt": "2026-12-16T21:17:25.776Z",
   "requestedSessions": 100,
   "requestedUniverse": 51,
-  "actualUniverse": 50,
+  "actualUniverse": 51,
   "indices": [
     "NIFTY",
     "BANKNIFTY"
@@ -82,8 +82,8 @@
         "wins": 42,
         "losses": 25,
         "winRate": 62.68656716417911,
-        "avgReturn": -1.0890828823513115,
-        "profitFactor": 0.35991880671891907,
+        "avgReturn": -1.09416828695911,
+        "profitFactor": 0.3588462800604666,
         "maxDrawdown": 100
       },
       "horizon3": {
@@ -91,17 +91,17 @@
         "wins": 44,
         "losses": 21,
         "winRate": 67.6923076923077,
-        "avgReturn": -0.6768207932272607,
-        "profitFactor": 0.6235603338020365,
+        "avgReturn": -0.6878081184367089,
+        "profitFactor": 0.6174493143480813,
         "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 63,
-        "wins": 46,
-        "losses": 17,
-        "winRate": 73.01587301587301,
-        "avgReturn": -0.3715910179362067,
-        "profitFactor": 0.8036201702136565,
+        "wins": 47,
+        "losses": 16,
+        "winRate": 74.60317460317461,
+        "avgReturn": -0.3611306325352804,
+        "profitFactor": 0.8081839631596232,
         "maxDrawdown": 100
       },
       "last20Signals": [
@@ -345,11 +345,11 @@
           "score": 6,
           "rsi": 51.97421541997293,
           "entry": 25989.150390625,
-          "exit": 0,
+          "exit": 25900.599609375,
           "horizon": 1,
-          "returnPct": -100,
-          "favorablePct": 0.2202842306867181,
-          "adversePct": -100,
+          "returnPct": -0.3407221087225021,
+          "favorablePct": 0.23490120764786404,
+          "adversePct": -0.7351174562401863,
           "win": false
         },
         {
@@ -357,12 +357,12 @@
           "direction": "BULLISH",
           "score": 8,
           "rsi": 61.06870909708356,
-          "entry": 0,
-          "exit": 25782.44921875,
+          "entry": 26017.19921875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": null,
-          "favorablePct": 0,
-          "adversePct": 0,
+          "returnPct": -100,
+          "favorablePct": 0.12683917174380888,
+          "adversePct": -1.4613380001180065,
           "win": false
         }
       ],
@@ -378,8 +378,8 @@
         "wins": 35,
         "losses": 33,
         "winRate": 51.470588235294116,
-        "avgReturn": -1.164384465676744,
-        "profitFactor": 0.34011959178162493,
+        "avgReturn": -1.1770950286151503,
+        "profitFactor": 0.33768711831842113,
         "maxDrawdown": 100
       },
       "horizon3": {
@@ -387,8 +387,8 @@
         "wins": 37,
         "losses": 29,
         "winRate": 56.060606060606055,
-        "avgReturn": -0.9771399190214497,
-        "profitFactor": 0.5017884879541742,
+        "avgReturn": -0.9756712980185277,
+        "profitFactor": 0.5021645095195998,
         "maxDrawdown": 100
       },
       "horizon5": {
@@ -396,8 +396,8 @@
         "wins": 36,
         "losses": 28,
         "winRate": 56.25,
-        "avgReturn": -1.0445906103354852,
-        "profitFactor": 0.5426093679902765,
+        "avgReturn": -1.0311414682221232,
+        "profitFactor": 0.545823680540381,
         "maxDrawdown": 100
       },
       "last20Signals": [
@@ -641,11 +641,11 @@
           "score": 6,
           "rsi": 49.563978574955584,
           "entry": 64640.44921875,
-          "exit": 0,
+          "exit": 64081.75,
           "horizon": 1,
-          "returnPct": -100,
-          "favorablePct": 0.06521047464778107,
-          "adversePct": -100,
+          "returnPct": -0.8643182798116156,
+          "favorablePct": 0.31404484723338566,
+          "adversePct": -1.1463410433494636,
           "win": false
         },
         {
@@ -653,12 +653,12 @@
           "direction": "BULLISH",
           "score": 6,
           "rsi": 61.96365461535675,
-          "entry": 0,
-          "exit": 63454.25,
+          "entry": 64519.69921875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": null,
-          "favorablePct": 0,
-          "adversePct": 0,
+          "returnPct": -100,
+          "favorablePct": 0.501784732291366,
+          "adversePct": -2.2456683075778194,
           "win": false
         }
       ],
@@ -671,29 +671,29 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 62,
-        "wins": 34,
-        "losses": 28,
-        "winRate": 54.83870967741935,
-        "avgReturn": 0.009024610479085813,
-        "profitFactor": 1.0108308721043942,
+        "wins": 33,
+        "losses": 29,
+        "winRate": 53.2258064516129,
+        "avgReturn": -0.02544518997758329,
+        "profitFactor": 0.9694619951788626,
         "maxDrawdown": 22.48011510596909
       },
       "horizon3": {
         "signals": 61,
-        "wins": 34,
-        "losses": 27,
-        "winRate": 55.73770491803278,
-        "avgReturn": -0.1911899320832829,
-        "profitFactor": 0.862271613885204,
+        "wins": 33,
+        "losses": 28,
+        "winRate": 54.09836065573771,
+        "avgReturn": -0.21111687911769678,
+        "profitFactor": 0.8479167457949256,
         "maxDrawdown": 39.3653642036245
       },
       "horizon5": {
         "signals": 59,
-        "wins": 32,
-        "losses": 27,
-        "winRate": 54.23728813559322,
-        "avgReturn": -0.21156426002452974,
-        "profitFactor": 0.8665798620744336,
+        "wins": 31,
+        "losses": 28,
+        "winRate": 52.54237288135594,
+        "avgReturn": -0.29693620939051313,
+        "profitFactor": 0.812741197367723,
         "maxDrawdown": 41.886495537767445
       },
       "last20Signals": [
@@ -950,12 +950,12 @@
           "score": -4,
           "rsi": 31.6019451170514,
           "entry": 1285.5999755859375,
-          "exit": 1258.699951171875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 2.1371276283134844,
-          "favorablePct": 2.44640613392364,
+          "returnPct": null,
+          "favorablePct": 3.8449091749545694,
           "adversePct": -0.3333629542396799,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -970,27 +970,27 @@
         "wins": 36,
         "losses": 30,
         "winRate": 54.54545454545454,
-        "avgReturn": 0.18786365921054468,
-        "profitFactor": 1.287491436961326,
-        "maxDrawdown": 21.997114191501186
+        "avgReturn": -1.317278903443958,
+        "profitFactor": 0.3897533629645505,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 64,
-        "wins": 36,
-        "losses": 28,
-        "winRate": 56.25,
-        "avgReturn": 0.17429075645934433,
-        "profitFactor": 1.1574979415863567,
-        "maxDrawdown": 43.143529588663
+        "wins": 35,
+        "losses": 29,
+        "winRate": 54.6875,
+        "avgReturn": -1.430906556936988,
+        "profitFactor": 0.46390374029444525,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 62,
-        "wins": 34,
-        "losses": 28,
-        "winRate": 54.83870967741935,
-        "avgReturn": -0.2590942201865576,
-        "profitFactor": 0.8505039564231535,
-        "maxDrawdown": 62.58592797885571
+        "wins": 33,
+        "losses": 29,
+        "winRate": 53.2258064516129,
+        "avgReturn": -1.8751473083395125,
+        "profitFactor": 0.4395888665358761,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -1246,9 +1246,9 @@
           "score": 8,
           "rsi": 71.53615115394604,
           "entry": 878,
-          "exit": 872.2000122070312,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.6605908648028236,
+          "returnPct": -100,
           "favorablePct": 0.9453289058050984,
           "adversePct": -1.0876979263062303,
           "win": false
@@ -1266,27 +1266,27 @@
         "wins": 40,
         "losses": 25,
         "winRate": 61.53846153846154,
-        "avgReturn": 0.4254804752214744,
-        "profitFactor": 1.92303853823574,
-        "maxDrawdown": 9.5541700331205
+        "avgReturn": -1.0863073307818178,
+        "profitFactor": 0.4493420103975845,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 63,
         "wins": 41,
         "losses": 22,
         "winRate": 65.07936507936508,
-        "avgReturn": 1.023907749289205,
-        "profitFactor": 2.8471707532721826,
-        "maxDrawdown": 13.935030989562225
+        "avgReturn": -0.5608955358672704,
+        "profitFactor": 0.737790802966253,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 61,
         "wins": 39,
         "losses": 22,
         "winRate": 63.934426229508205,
-        "avgReturn": 1.5339568297074866,
-        "profitFactor": 3.2105250137824277,
-        "maxDrawdown": 16.219414616874584
+        "avgReturn": -0.08846775586070148,
+        "profitFactor": 0.9618073882582905,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -1542,11 +1542,11 @@
           "score": 8,
           "rsi": 64.84500114501867,
           "entry": 1678.4000244140625,
-          "exit": 1649.300048828125,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -1.7337926097860001,
+          "returnPct": -100,
           "favorablePct": 0.2740690847846894,
-          "adversePct": -2.222357500331107,
+          "adversePct": -2.6870814424399314,
           "win": false
         }
       ],
@@ -1858,27 +1858,27 @@
         "wins": 33,
         "losses": 36,
         "winRate": 47.82608695652174,
-        "avgReturn": 0.004748339980219974,
-        "profitFactor": 1.0062800659991546,
-        "maxDrawdown": 18.118005346898798
+        "avgReturn": -1.435493891917797,
+        "profitFactor": 0.3464152643256571,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 67,
-        "wins": 34,
-        "losses": 33,
-        "winRate": 50.74626865671642,
-        "avgReturn": -0.2335760654069243,
-        "profitFactor": 0.807533434625575,
-        "maxDrawdown": 42.21592498059488
+        "wins": 33,
+        "losses": 34,
+        "winRate": 49.25373134328358,
+        "avgReturn": -1.7619283748044203,
+        "profitFactor": 0.34891220740864126,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 65,
-        "wins": 32,
-        "losses": 33,
-        "winRate": 49.23076923076923,
-        "avgReturn": -0.4979679104277563,
-        "profitFactor": 0.7085227709795838,
-        "maxDrawdown": 57.62741126086253
+        "wins": 31,
+        "losses": 34,
+        "winRate": 47.69230769230769,
+        "avgReturn": -2.053475843329458,
+        "profitFactor": 0.36755602297812273,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -2134,11 +2134,11 @@
           "score": 6,
           "rsi": 65.6949860910984,
           "entry": 1460,
-          "exit": 1450.9000244140625,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.6232859990368156,
+          "returnPct": -100,
           "favorablePct": 1.3013698630137016,
-          "adversePct": -1.1712312045162654,
+          "adversePct": -1.7123287671232834,
           "win": false
         }
       ],
@@ -2154,9 +2154,9 @@
         "wins": 38,
         "losses": 30,
         "winRate": 55.88235294117647,
-        "avgReturn": 0.3342792870130567,
-        "profitFactor": 1.706041386487898,
-        "maxDrawdown": 9.470243532797308
+        "avgReturn": -1.1197822692500736,
+        "profitFactor": 0.4190545937667054,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 66,
@@ -2172,9 +2172,9 @@
         "wins": 41,
         "losses": 24,
         "winRate": 63.07692307692307,
-        "avgReturn": 1.1827475555694253,
-        "profitFactor": 2.6732677782581336,
-        "maxDrawdown": 27.447895586918353
+        "avgReturn": -0.34966213385385503,
+        "profitFactor": 0.8438491520169311,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -2430,9 +2430,9 @@
           "score": 6,
           "rsi": 61.629973621673436,
           "entry": 525,
-          "exit": 519.0999755859375,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -1.1238141741071406,
+          "returnPct": -100,
           "favorablePct": 0,
           "adversePct": -2.3047572544642847,
           "win": false
@@ -2450,27 +2450,27 @@
         "wins": 30,
         "losses": 34,
         "winRate": 46.875,
-        "avgReturn": -1.3808322961732356,
-        "profitFactor": 0.42362665936716654,
+        "avgReturn": -1.409950148440561,
+        "profitFactor": 0.4185396921651089,
         "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 62,
-        "wins": 38,
-        "losses": 24,
-        "winRate": 61.29032258064516,
-        "avgReturn": -0.824171305162392,
-        "profitFactor": 0.6834907716418454,
+        "wins": 37,
+        "losses": 25,
+        "winRate": 59.67741935483871,
+        "avgReturn": -0.8420219829402784,
+        "profitFactor": 0.6775228119538391,
         "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 60,
-        "wins": 37,
-        "losses": 23,
-        "winRate": 61.66666666666667,
-        "avgReturn": 1.1753312719681783,
-        "profitFactor": 2.0676153716413457,
-        "maxDrawdown": 30.31530121889664
+        "wins": 36,
+        "losses": 24,
+        "winRate": 60,
+        "avgReturn": -0.5506183631295543,
+        "profitFactor": 0.8010455974470059,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -2713,11 +2713,11 @@
           "score": 4,
           "rsi": 42.893081761006286,
           "entry": 982,
-          "exit": 0,
+          "exit": 963.7000122070312,
           "horizon": 1,
-          "returnPct": -100,
-          "favorablePct": 1.7006122410418767,
-          "adversePct": -100,
+          "returnPct": -1.8635425451088317,
+          "favorablePct": 3.019350754996175,
+          "adversePct": -1.8635425451088317,
           "win": false
         },
         {
@@ -2725,12 +2725,12 @@
           "direction": "BULLISH",
           "score": 8,
           "rsi": 56.76470588235294,
-          "entry": 0,
-          "exit": 972.4000244140625,
+          "entry": 998.5,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": null,
-          "favorablePct": 0,
-          "adversePct": 0,
+          "returnPct": -100,
+          "favorablePct": 1.3169779082686572,
+          "adversePct": -3.695545760046315,
           "win": false
         }
       ],
@@ -2743,11 +2743,11 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 61,
-        "wins": 31,
-        "losses": 30,
-        "winRate": 50.81967213114754,
-        "avgReturn": -1.3754967503051705,
-        "profitFactor": 0.40917408636746244,
+        "wins": 32,
+        "losses": 29,
+        "winRate": 52.459016393442624,
+        "avgReturn": -1.3712930285699967,
+        "profitFactor": 0.41097973784158626,
         "maxDrawdown": 100
       },
       "horizon3": {
@@ -2764,8 +2764,8 @@
         "wins": 37,
         "losses": 22,
         "winRate": 62.71186440677966,
-        "avgReturn": 0.15656798876744382,
-        "profitFactor": 1.0997027723212458,
+        "avgReturn": 0.1631216267975162,
+        "profitFactor": 1.1043114708016766,
         "maxDrawdown": 48.286558753699076
       },
       "last20Signals": [
@@ -3009,24 +3009,24 @@
           "score": 6,
           "rsi": 45.11277746928736,
           "entry": 1091.9000244140625,
-          "exit": 0,
+          "exit": 1094.699951171875,
           "horizon": 1,
-          "returnPct": -100,
-          "favorablePct": 1.7309299378580612,
-          "adversePct": -100,
-          "win": false
+          "returnPct": 0.25642702584560695,
+          "favorablePct": 1.740086049562617,
+          "adversePct": -0.384657308203773,
+          "win": true
         },
         {
           "date": "2026-12-15",
           "direction": "BULLISH",
           "score": 6,
           "rsi": 51.61943479906811,
-          "entry": 0,
-          "exit": 1086.199951171875,
+          "entry": 1110,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": null,
-          "favorablePct": 0,
-          "adversePct": 0,
+          "returnPct": -100,
+          "favorablePct": 0.08108328054616809,
+          "adversePct": -2.9459415470157624,
           "win": false
         }
       ],
@@ -3042,9 +3042,9 @@
         "wins": 33,
         "losses": 27,
         "winRate": 55.00000000000001,
-        "avgReturn": 0.2944961153954472,
-        "profitFactor": 1.5384381753643617,
-        "maxDrawdown": 11.499072591476505
+        "avgReturn": -1.3560531892628993,
+        "profitFactor": 0.3829093746142687,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 58,
@@ -3318,11 +3318,11 @@
           "score": 6,
           "rsi": 51.36917403865022,
           "entry": 1902.699951171875,
-          "exit": 1884.300048828125,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.9670417204992066,
+          "returnPct": -100,
           "favorablePct": 0.357389446714218,
-          "adversePct": -1.529404337663165,
+          "adversePct": -2.3072425222228077,
           "win": false
         }
       ],
@@ -3335,29 +3335,29 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 67,
-        "wins": 43,
-        "losses": 24,
-        "winRate": 64.17910447761194,
-        "avgReturn": 0.2873413297469871,
-        "profitFactor": 1.3281051231802738,
+        "wins": 42,
+        "losses": 25,
+        "winRate": 62.68656716417911,
+        "avgReturn": 0.2752641359690677,
+        "profitFactor": 1.3143145934445568,
         "maxDrawdown": 29.470481861091585
       },
       "horizon3": {
         "signals": 65,
-        "wins": 43,
-        "losses": 22,
-        "winRate": 66.15384615384615,
-        "avgReturn": 0.446307404482891,
-        "profitFactor": 1.3049043319169789,
+        "wins": 42,
+        "losses": 23,
+        "winRate": 64.61538461538461,
+        "avgReturn": 0.4318702159432941,
+        "profitFactor": 1.2950412615708224,
         "maxDrawdown": 54.16011060768741
       },
       "horizon5": {
         "signals": 63,
-        "wins": 42,
-        "losses": 21,
-        "winRate": 66.66666666666666,
-        "avgReturn": 0.4316596675101211,
-        "profitFactor": 1.2087478720023508,
+        "wins": 41,
+        "losses": 22,
+        "winRate": 65.07936507936508,
+        "avgReturn": 0.4044554086447217,
+        "profitFactor": 1.1955920652986356,
         "maxDrawdown": 71.7410627301875
       },
       "last20Signals": [
@@ -3614,12 +3614,12 @@
           "score": -8,
           "rsi": 21.391008609840384,
           "entry": 897,
-          "exit": 889.7999877929688,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.8091719831206046,
-          "favorablePct": 0.8771915976034217,
+          "returnPct": null,
+          "favorablePct": 1.7006802721088343,
           "adversePct": -1.4285714285714235,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -3634,27 +3634,27 @@
         "wins": 30,
         "losses": 29,
         "winRate": 50.847457627118644,
-        "avgReturn": 0.13355151730767487,
-        "profitFactor": 1.1413800058720585,
-        "maxDrawdown": 12.623928247783795
+        "avgReturn": -1.4815187779207701,
+        "profitFactor": 0.42121352359419933,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 57,
         "wins": 26,
         "losses": 31,
         "winRate": 45.614035087719294,
-        "avgReturn": -0.4430277354947302,
-        "profitFactor": 0.7477265048455242,
-        "maxDrawdown": 36.34585065713047
+        "avgReturn": -2.0728016885261,
+        "profitFactor": 0.3878163090655814,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 55,
         "wins": 24,
         "losses": 31,
         "winRate": 43.63636363636363,
-        "avgReturn": -0.6959005218738454,
-        "profitFactor": 0.6945568331141099,
-        "maxDrawdown": 53.25562545834862
+        "avgReturn": -2.353559430923449,
+        "profitFactor": 0.40204123779663287,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -3910,11 +3910,11 @@
           "score": 4,
           "rsi": 62.558538186462414,
           "entry": 1184.5,
-          "exit": 1128.699951171875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -4.71085258152174,
+          "returnPct": -100,
           "favorablePct": 0.21105951878430673,
-          "adversePct": -4.9387927395525555,
+          "adversePct": -5.690166687552766,
           "win": false
         }
       ],
@@ -3930,27 +3930,27 @@
         "wins": 33,
         "losses": 31,
         "winRate": 51.5625,
-        "avgReturn": 0.18623059887930327,
-        "profitFactor": 1.2236740393038157,
-        "maxDrawdown": 11.478888649084807
+        "avgReturn": -1.3457541375636244,
+        "profitFactor": 0.4308703974541133,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 62,
         "wins": 28,
         "losses": 34,
         "winRate": 45.16129032258064,
-        "avgReturn": -0.02148151608864919,
-        "profitFactor": 0.9862373585060649,
-        "maxDrawdown": 27.232305383047567
+        "avgReturn": -1.588268838494723,
+        "profitFactor": 0.4921836864427153,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 60,
         "wins": 26,
         "losses": 34,
         "winRate": 43.333333333333336,
-        "avgReturn": -0.41786075281326057,
-        "profitFactor": 0.8046553985950574,
-        "maxDrawdown": 50.43198282770247
+        "avgReturn": -2.0257587627635094,
+        "profitFactor": 0.45936421527665416,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -4206,11 +4206,11 @@
           "score": 4,
           "rsi": 61.07844077780447,
           "entry": 2637,
-          "exit": 2585.5,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -1.9529768676526338,
+          "returnPct": -100,
           "favorablePct": 1.3196833078545689,
-          "adversePct": -2.464922260144098,
+          "adversePct": -2.840345177995829,
           "win": false
         }
       ],
@@ -4226,27 +4226,27 @@
         "wins": 27,
         "losses": 35,
         "winRate": 43.54838709677419,
-        "avgReturn": -0.2793121391239056,
-        "profitFactor": 0.7649338391870076,
-        "maxDrawdown": 21.401703727968847
+        "avgReturn": -1.8203517110027485,
+        "profitFactor": 0.33302550258024033,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 60,
         "wins": 27,
         "losses": 33,
         "winRate": 45,
-        "avgReturn": -0.7647544680933432,
-        "profitFactor": 0.625350290106381,
-        "maxDrawdown": 42.98218998007049
+        "avgReturn": -2.3488404370953595,
+        "profitFactor": 0.35210442176190987,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 58,
         "wins": 28,
         "losses": 30,
         "winRate": 48.275862068965516,
-        "avgReturn": -0.8347097711237327,
-        "profitFactor": 0.6840520585318601,
-        "maxDrawdown": 60.78685736316633
+        "avgReturn": -2.473419394229267,
+        "profitFactor": 0.42218352414498783,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -4502,11 +4502,11 @@
           "score": 6,
           "rsi": 64.90960524946479,
           "entry": 1541.9000244140625,
-          "exit": 1473.199951171875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -4.455546543511746,
+          "returnPct": -100,
           "favorablePct": 0.36318668508132923,
-          "adversePct": -4.533369434287748,
+          "adversePct": -5.311630009551715,
           "win": false
         }
       ],
@@ -4522,27 +4522,27 @@
         "wins": 31,
         "losses": 33,
         "winRate": 48.4375,
-        "avgReturn": 0.0667682527291881,
-        "profitFactor": 1.064469590531941,
-        "maxDrawdown": 23.740843981191436
+        "avgReturn": -1.452042117716515,
+        "profitFactor": 0.43156711231946365,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 62,
         "wins": 30,
         "losses": 32,
         "winRate": 48.38709677419355,
-        "avgReturn": 0.021258373009452672,
-        "profitFactor": 1.0127622891364247,
-        "maxDrawdown": 37.37060912143556
+        "avgReturn": -1.5362521918996561,
+        "profitFactor": 0.5233809128230461,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 60,
         "wins": 35,
         "losses": 25,
         "winRate": 58.333333333333336,
-        "avgReturn": -0.04804555662864019,
-        "profitFactor": 0.9757128384722311,
-        "maxDrawdown": 46.75776712571533
+        "avgReturn": -1.6168273905297679,
+        "profitFactor": 0.5441717925851878,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -4798,11 +4798,11 @@
           "score": 4,
           "rsi": 60.07236462164853,
           "entry": 196.6999969482422,
-          "exit": 191.1999969482422,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -2.796136291474993,
+          "returnPct": -100,
           "favorablePct": 0.3507892486586117,
-          "adversePct": -2.8469704787032035,
+          "adversePct": -4.2907994775551845,
           "win": false
         }
       ],
@@ -4818,27 +4818,27 @@
         "wins": 30,
         "losses": 33,
         "winRate": 47.61904761904761,
-        "avgReturn": 0.08242422495334346,
-        "profitFactor": 1.0981272015914347,
-        "maxDrawdown": 11.748208570805083
+        "avgReturn": -1.4851505820052509,
+        "profitFactor": 0.3831273380197435,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 61,
         "wins": 31,
         "losses": 30,
         "winRate": 50.81967213114754,
-        "avgReturn": -0.45995869169776854,
-        "profitFactor": 0.7150354681344466,
-        "maxDrawdown": 36.72854290716978
+        "avgReturn": -2.0901277024308516,
+        "profitFactor": 0.355745938027705,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 59,
         "wins": 27,
         "losses": 32,
         "winRate": 45.76271186440678,
-        "avgReturn": -1.2303861226180575,
-        "profitFactor": 0.4975323696312396,
-        "maxDrawdown": 62.99367116705308
+        "avgReturn": -2.895592414240035,
+        "profitFactor": 0.2961431001373479,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -5094,9 +5094,9 @@
           "score": 4,
           "rsi": 61.535520300653474,
           "entry": 953.5,
-          "exit": 941.6500244140625,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -1.2427871616085495,
+          "returnPct": -100,
           "favorablePct": 2.6638725132734686,
           "adversePct": -1.9402202412165725,
           "win": false
@@ -5111,30 +5111,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 64,
-        "wins": 36,
-        "losses": 28,
-        "winRate": 56.25,
-        "avgReturn": 0.4134836864172469,
-        "profitFactor": 1.9954207335187784,
-        "maxDrawdown": 7.852982594657701
+        "wins": 35,
+        "losses": 29,
+        "winRate": 54.6875,
+        "avgReturn": -1.2012801305317602,
+        "profitFactor": 0.39264435751304977,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 62,
         "wins": 38,
         "losses": 24,
         "winRate": 61.29032258064516,
-        "avgReturn": 0.6010805179237013,
-        "profitFactor": 1.99886536533422,
+        "avgReturn": 0.6949284242031404,
+        "profitFactor": 2.3681972107618257,
         "maxDrawdown": 12.608459897409388
       },
       "horizon5": {
         "signals": 61,
-        "wins": 40,
-        "losses": 21,
-        "winRate": 65.57377049180327,
-        "avgReturn": 0.9899225405868659,
-        "profitFactor": 2.4801531276084146,
-        "maxDrawdown": 23.775644468362973
+        "wins": 39,
+        "losses": 22,
+        "winRate": 63.934426229508205,
+        "avgReturn": -0.7184094897817166,
+        "profitFactor": 0.6887498257566667,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -5390,12 +5390,12 @@
           "score": 8,
           "rsi": 57.82286253035338,
           "entry": 4212.39990234375,
-          "exit": 4353.2998046875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 3.344884284736449,
-          "favorablePct": 3.4089853998988007,
+          "returnPct": -100,
+          "favorablePct": 3.454088010947043,
           "adversePct": -1.2035824757056224,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -5407,11 +5407,11 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 65,
-        "wins": 40,
-        "losses": 25,
-        "winRate": 61.53846153846154,
-        "avgReturn": 0.11869375360228449,
-        "profitFactor": 1.1902713786169017,
+        "wins": 39,
+        "losses": 26,
+        "winRate": 60,
+        "avgReturn": 0.11250877216519815,
+        "profitFactor": 1.1803565776350602,
         "maxDrawdown": 15.146344689749364
       },
       "horizon3": {
@@ -5419,17 +5419,17 @@
         "wins": 41,
         "losses": 23,
         "winRate": 64.0625,
-        "avgReturn": 0.373024995864842,
-        "profitFactor": 1.4646374077082267,
+        "avgReturn": 0.3960577352515169,
+        "profitFactor": 1.5078981369175875,
         "maxDrawdown": 24.72201478363207
       },
       "horizon5": {
         "signals": 62,
-        "wins": 41,
-        "losses": 21,
-        "winRate": 66.12903225806451,
-        "avgReturn": 0.7022335595227399,
-        "profitFactor": 1.6638755407707688,
+        "wins": 40,
+        "losses": 22,
+        "winRate": 64.51612903225806,
+        "avgReturn": 0.6870235334419155,
+        "profitFactor": 1.649496330104153,
         "maxDrawdown": 30.709710067841534
       },
       "last20Signals": [
@@ -5686,12 +5686,12 @@
           "score": -4,
           "rsi": 33.34324006747211,
           "entry": 2022.9000244140625,
-          "exit": 2014.800048828125,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.4020237934106108,
+          "returnPct": null,
           "favorablePct": 1.018727810939457,
           "adversePct": -1.0564918359470488,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -5715,18 +5715,18 @@
         "wins": 33,
         "losses": 27,
         "winRate": 55.00000000000001,
-        "avgReturn": 0.4327267377978789,
-        "profitFactor": 1.5641268755190225,
-        "maxDrawdown": 27.014692417345422
+        "avgReturn": -1.230894592252128,
+        "profitFactor": 0.4936037991733107,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 59,
         "wins": 30,
         "losses": 29,
         "winRate": 50.847457627118644,
-        "avgReturn": 0.4689476143163652,
-        "profitFactor": 1.4183430117039189,
-        "maxDrawdown": 37.92258105543264
+        "avgReturn": -1.2155953211409452,
+        "profitFactor": 0.566711049055434,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -6002,27 +6002,27 @@
         "wins": 44,
         "losses": 25,
         "winRate": 63.76811594202898,
-        "avgReturn": 0.5673012610123636,
-        "profitFactor": 2.3318929445699967,
-        "maxDrawdown": 7.570320861151303
+        "avgReturn": -0.8654391226132951,
+        "profitFactor": 0.5343788232526966,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 67,
         "wins": 46,
         "losses": 21,
         "winRate": 68.65671641791045,
-        "avgReturn": 0.9538178570361742,
-        "profitFactor": 2.615862023022131,
-        "maxDrawdown": 17.692773846796356
+        "avgReturn": -0.5116987376498202,
+        "profitFactor": 0.7510951773589403,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 65,
         "wins": 47,
         "losses": 18,
         "winRate": 72.3076923076923,
-        "avgReturn": 1.2744863942201246,
-        "profitFactor": 2.674560927468362,
-        "maxDrawdown": 28.26362413998013
+        "avgReturn": -0.21136999143766586,
+        "profitFactor": 0.905929983957671,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -6278,9 +6278,9 @@
           "score": 4,
           "rsi": 70.54302045955686,
           "entry": 2200,
-          "exit": 2174.89990234375,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -1.1409135298295459,
+          "returnPct": -100,
           "favorablePct": 0.08635919744317544,
           "adversePct": -1.5454545454545499,
           "win": false
@@ -6313,11 +6313,11 @@
       },
       "horizon5": {
         "signals": 59,
-        "wins": 36,
-        "losses": 23,
-        "winRate": 61.016949152542374,
-        "avgReturn": -0.9915652706954039,
-        "profitFactor": 0.6755935671816822,
+        "wins": 35,
+        "losses": 24,
+        "winRate": 59.32203389830508,
+        "avgReturn": -1.0282312881859053,
+        "profitFactor": 0.6665896737330006,
         "maxDrawdown": 100
       },
       "last20Signals": [
@@ -6585,6 +6585,41 @@
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
     },
     {
+      "name": "TATAMOTORS",
+      "source": "Yahoo chart via AllOrigins fallback",
+      "sessions": 0,
+      "lastDate": null,
+      "horizon1": {
+        "signals": 0,
+        "wins": 0,
+        "losses": 0,
+        "winRate": null,
+        "avgReturn": null,
+        "profitFactor": null,
+        "maxDrawdown": null
+      },
+      "horizon3": {
+        "signals": 0,
+        "wins": 0,
+        "losses": 0,
+        "winRate": null,
+        "avgReturn": null,
+        "profitFactor": null,
+        "maxDrawdown": null
+      },
+      "horizon5": {
+        "signals": 0,
+        "wins": 0,
+        "losses": 0,
+        "winRate": null,
+        "avgReturn": null,
+        "profitFactor": null,
+        "maxDrawdown": null
+      },
+      "last20Signals": [],
+      "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
+    },
+    {
       "name": "MARUTI",
       "source": "Yahoo chart via AllOrigins fallback",
       "sessions": 130,
@@ -6600,21 +6635,21 @@
       },
       "horizon3": {
         "signals": 68,
-        "wins": 47,
-        "losses": 21,
-        "winRate": 69.11764705882352,
-        "avgReturn": 1.6616128490562363,
-        "profitFactor": 3.7673210338996346,
-        "maxDrawdown": 16.292397964295866
+        "wins": 46,
+        "losses": 22,
+        "winRate": 67.64705882352942,
+        "avgReturn": 0.18842754844592613,
+        "profitFactor": 1.0909825658134396,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 66,
         "wins": 45,
         "losses": 21,
         "winRate": 68.18181818181817,
-        "avgReturn": 2.1849913297008006,
-        "profitFactor": 4.376980472894113,
-        "maxDrawdown": 18.738298342929173
+        "avgReturn": 0.6710630561394996,
+        "profitFactor": 1.3105402670032744,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -6890,9 +6925,9 @@
         "wins": 36,
         "losses": 27,
         "winRate": 57.14285714285714,
-        "avgReturn": 0.7673559196387627,
-        "profitFactor": 2.7316163453388578,
-        "maxDrawdown": 11.99451559287537
+        "avgReturn": -0.8127101048717063,
+        "profitFactor": 0.598306664641889,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 61,
@@ -7166,9 +7201,9 @@
           "score": 6,
           "rsi": 53.73461511227852,
           "entry": 3510,
-          "exit": 3494,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.4558404558404505,
+          "returnPct": -100,
           "favorablePct": 0.911680911680901,
           "adversePct": -1.0826210826210825,
           "win": false
@@ -7183,30 +7218,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 64,
-        "wins": 38,
-        "losses": 26,
-        "winRate": 59.375,
-        "avgReturn": 0.4161365662133672,
-        "profitFactor": 1.7481937266775578,
-        "maxDrawdown": 16.39842011206416
+        "wins": 37,
+        "losses": 27,
+        "winRate": 57.8125,
+        "avgReturn": -1.165000481979404,
+        "profitFactor": 0.4501312417969655,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 62,
-        "wins": 38,
-        "losses": 24,
-        "winRate": 61.29032258064516,
-        "avgReturn": 0.752317866436482,
-        "profitFactor": 1.931102957101414,
-        "maxDrawdown": 23.112734534000367
+        "wins": 37,
+        "losses": 25,
+        "winRate": 59.67741935483871,
+        "avgReturn": -0.8917081279261864,
+        "profitFactor": 0.6316608657107248,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 60,
-        "wins": 39,
-        "losses": 21,
-        "winRate": 65,
-        "avgReturn": 1.311127400769019,
-        "profitFactor": 2.509491841845427,
-        "maxDrawdown": 25.478682082932245
+        "wins": 38,
+        "losses": 22,
+        "winRate": 63.33333333333333,
+        "avgReturn": -0.392973071972272,
+        "profitFactor": 0.8449966448597224,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -7462,12 +7497,12 @@
           "score": 8,
           "rsi": 57.78668002003004,
           "entry": 8300,
-          "exit": 8399,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 1.1927710843373518,
+          "returnPct": -100,
           "favorablePct": 2.710843373493965,
           "adversePct": -0.12048192771084709,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -7482,27 +7517,27 @@
         "wins": 31,
         "losses": 29,
         "winRate": 51.66666666666667,
-        "avgReturn": 0.08172912935772247,
-        "profitFactor": 1.091932063439025,
-        "maxDrawdown": 21.98654483017298
+        "avgReturn": -1.5849375373089443,
+        "profitFactor": 0.3798380396032515,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 59,
         "wins": 29,
         "losses": 30,
         "winRate": 49.152542372881356,
-        "avgReturn": 0.21274707437914378,
-        "profitFactor": 1.1519867735405322,
-        "maxDrawdown": 33.81987320312068
+        "avgReturn": 0.17980063927280188,
+        "profitFactor": 1.1254960033036405,
+        "maxDrawdown": 35.14392605173324
       },
       "horizon5": {
         "signals": 57,
         "wins": 25,
         "losses": 32,
         "winRate": 43.859649122807014,
-        "avgReturn": 0.25773358476685293,
-        "profitFactor": 1.1519008294248352,
-        "maxDrawdown": 43.18473285563165
+        "avgReturn": 0.21723149266353384,
+        "profitFactor": 1.1250451261115588,
+        "maxDrawdown": 44.53341219183968
       },
       "last20Signals": [
         {
@@ -7757,12 +7792,12 @@
           "direction": "BULLISH",
           "score": 6,
           "rsi": 49.75938402309914,
-          "entry": 0,
-          "exit": 10489,
+          "entry": 10650,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": null,
-          "favorablePct": 0,
-          "adversePct": 0,
+          "returnPct": -100,
+          "favorablePct": 2.4507042253521183,
+          "adversePct": -1.802816901408455,
           "win": false
         }
       ],
@@ -7778,27 +7813,27 @@
         "wins": 27,
         "losses": 35,
         "winRate": 43.54838709677419,
-        "avgReturn": 0.2803919321526919,
-        "profitFactor": 1.3823580658034316,
-        "maxDrawdown": 18.7309282648801
+        "avgReturn": -1.3261485899472973,
+        "profitFactor": 0.43323675741584544,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 60,
         "wins": 27,
         "losses": 33,
         "winRate": 45,
-        "avgReturn": 0.46996638597571994,
-        "profitFactor": 1.3992487098238953,
-        "maxDrawdown": 31.913783745230983
+        "avgReturn": -1.19394578196579,
+        "profitFactor": 0.5797503082162955,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 58,
         "wins": 28,
         "losses": 30,
         "winRate": 48.275862068965516,
-        "avgReturn": 0.48355859039047155,
-        "profitFactor": 1.291682889896595,
-        "maxDrawdown": 36.6097722861529
+        "avgReturn": -1.2234453077552754,
+        "profitFactor": 0.636401704685836,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -8054,11 +8089,11 @@
           "score": 6,
           "rsi": 56.20825075240403,
           "entry": 4791,
-          "exit": 4772.10009765625,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -0.3944876298006661,
+          "returnPct": -100,
           "favorablePct": 1.0227509914422894,
-          "adversePct": -0.8056793499530368,
+          "adversePct": -1.5863076601962067,
           "win": false
         }
       ],
@@ -8092,9 +8127,9 @@
         "wins": 43,
         "losses": 24,
         "winRate": 64.17910447761194,
-        "avgReturn": 0.03123212714516457,
-        "profitFactor": 1.01556136748573,
-        "maxDrawdown": 62.93312437579264
+        "avgReturn": -1.3808446730407136,
+        "profitFactor": 0.5961387392174087,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -8367,29 +8402,29 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 57,
-        "wins": 29,
-        "losses": 28,
-        "winRate": 50.877192982456144,
-        "avgReturn": -0.1981052205415018,
-        "profitFactor": 0.8511324024413501,
+        "wins": 28,
+        "losses": 29,
+        "winRate": 49.122807017543856,
+        "avgReturn": -0.23706924034263854,
+        "profitFactor": 0.8218526085865098,
         "maxDrawdown": 35.17225561789928
       },
       "horizon3": {
         "signals": 55,
-        "wins": 27,
-        "losses": 28,
-        "winRate": 49.09090909090909,
-        "avgReturn": -0.0316572724479356,
-        "profitFactor": 0.9840416535194089,
+        "wins": 26,
+        "losses": 29,
+        "winRate": 47.27272727272727,
+        "avgReturn": -0.08099509442617057,
+        "profitFactor": 0.9591705892474852,
         "maxDrawdown": 47.581276143971294
       },
       "horizon5": {
         "signals": 53,
-        "wins": 27,
-        "losses": 26,
-        "winRate": 50.943396226415096,
-        "avgReturn": 0.3012202733564112,
-        "profitFactor": 1.151388668160842,
+        "wins": 26,
+        "losses": 27,
+        "winRate": 49.056603773584904,
+        "avgReturn": 0.2089680567637119,
+        "profitFactor": 1.1050241255315036,
         "maxDrawdown": 41.22320993561994
       },
       "last20Signals": [
@@ -8646,12 +8681,12 @@
           "score": -8,
           "rsi": 5.426974439667305,
           "entry": 2490,
-          "exit": 2435.89990234375,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 2.2209491286647953,
-          "favorablePct": 2.7566874452857215,
+          "returnPct": null,
+          "favorablePct": 3.203881559767896,
           "adversePct": -0.012048701852862553,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -8663,20 +8698,20 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 49,
-        "wins": 18,
-        "losses": 31,
-        "winRate": 36.734693877551024,
-        "avgReturn": -0.5956321545745701,
-        "profitFactor": 0.4804917444876711,
+        "wins": 17,
+        "losses": 32,
+        "winRate": 34.69387755102041,
+        "avgReturn": -0.6485752324064674,
+        "profitFactor": 0.43431497952516274,
         "maxDrawdown": 30.365390074421516
       },
       "horizon3": {
         "signals": 47,
-        "wins": 16,
-        "losses": 31,
-        "winRate": 34.04255319148936,
-        "avgReturn": -0.8211459944281806,
-        "profitFactor": 0.44179072281137016,
+        "wins": 15,
+        "losses": 32,
+        "winRate": 31.914893617021278,
+        "avgReturn": -0.8778526526060452,
+        "profitFactor": 0.4032419350342447,
         "maxDrawdown": 34.930581706781716
       },
       "horizon5": {
@@ -8942,12 +8977,12 @@
           "score": -4,
           "rsi": 37.257566480633955,
           "entry": 1878.5,
-          "exit": 1831,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 2.594210813762965,
+          "returnPct": null,
           "favorablePct": 3.157605711147715,
           "adversePct": -0.058521791882582,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -8959,29 +8994,29 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 65,
-        "wins": 28,
-        "losses": 37,
-        "winRate": 43.07692307692308,
-        "avgReturn": -0.06184038332225455,
-        "profitFactor": 0.9559164196678542,
+        "wins": 27,
+        "losses": 38,
+        "winRate": 41.53846153846154,
+        "avgReturn": -0.07669822083154065,
+        "profitFactor": 0.9453248508868296,
         "maxDrawdown": 44.25393884512131
       },
       "horizon3": {
         "signals": 63,
-        "wins": 30,
-        "losses": 33,
-        "winRate": 47.61904761904761,
-        "avgReturn": -0.4743005096626353,
-        "profitFactor": 0.7845103392830632,
+        "wins": 29,
+        "losses": 34,
+        "winRate": 46.03174603174603,
+        "avgReturn": -0.5503906131869432,
+        "profitFactor": 0.7499402086204746,
         "maxDrawdown": 61.37131902834284
       },
       "horizon5": {
         "signals": 61,
-        "wins": 29,
-        "losses": 32,
-        "winRate": 47.540983606557376,
-        "avgReturn": -0.5869178423956025,
-        "profitFactor": 0.7646859067577275,
+        "wins": 28,
+        "losses": 33,
+        "winRate": 45.90163934426229,
+        "avgReturn": -0.6860845322070023,
+        "profitFactor": 0.724926816119828,
         "maxDrawdown": 66.02064255416593
       },
       "last20Signals": [
@@ -9238,12 +9273,12 @@
           "score": -8,
           "rsi": 7.007707879864697,
           "entry": 1150,
-          "exit": 1139,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.9657594381035972,
-          "favorablePct": 1.3215859030837107,
+          "returnPct": null,
+          "favorablePct": 2.304067696519807,
           "adversePct": -0.5018211267602712,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -9267,9 +9302,9 @@
         "wins": 26,
         "losses": 37,
         "winRate": 41.269841269841265,
-        "avgReturn": -0.21640052309042326,
-        "profitFactor": 0.7857859786879184,
-        "maxDrawdown": 39.16909266759091
+        "avgReturn": -0.18052790168819544,
+        "profitFactor": 0.8147167040469835,
+        "maxDrawdown": 37.762541574209386
       },
       "horizon5": {
         "signals": 61,
@@ -9554,9 +9589,9 @@
         "wins": 25,
         "losses": 32,
         "winRate": 43.859649122807014,
-        "avgReturn": -0.21688168514672118,
-        "profitFactor": 0.7528026599711114,
-        "maxDrawdown": 14.800903629669698
+        "avgReturn": -1.9474273748598279,
+        "profitFactor": 0.2532607721241326,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 55,
@@ -9830,9 +9865,9 @@
           "score": 6,
           "rsi": 53.06858688724525,
           "entry": 268.6000061035156,
-          "exit": 264.95001220703125,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -1.3588956863529233,
+          "returnPct": -100,
           "favorablePct": 0.055842849246467985,
           "adversePct": -2.6805703810209303,
           "win": false
@@ -9847,20 +9882,20 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 61,
-        "wins": 31,
-        "losses": 30,
-        "winRate": 50.81967213114754,
-        "avgReturn": 0.0034363628441234375,
-        "profitFactor": 1.0070665917241794,
+        "wins": 30,
+        "losses": 31,
+        "winRate": 49.18032786885246,
+        "avgReturn": -0.009571886464008588,
+        "profitFactor": 0.9803162189967741,
         "maxDrawdown": 8.132325033585728
       },
       "horizon3": {
         "signals": 59,
-        "wins": 29,
-        "losses": 30,
-        "winRate": 49.152542372881356,
-        "avgReturn": -0.09326258451164862,
-        "profitFactor": 0.8615165706838576,
+        "wins": 28,
+        "losses": 31,
+        "winRate": 47.45762711864407,
+        "avgReturn": -0.11401949000952936,
+        "profitFactor": 0.8306951274396099,
         "maxDrawdown": 12.391395408328707
       },
       "horizon5": {
@@ -10126,12 +10161,12 @@
           "score": -6,
           "rsi": 43.36281802171624,
           "entry": 219.75,
-          "exit": 218.02000427246094,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.7935032077960535,
-          "favorablePct": 1.239289814642186,
+          "returnPct": null,
+          "favorablePct": 2.600619812631355,
           "adversePct": 0,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -10143,11 +10178,11 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 64,
-        "wins": 29,
-        "losses": 35,
-        "winRate": 45.3125,
-        "avgReturn": -0.11848713716066342,
-        "profitFactor": 0.8365559848353811,
+        "wins": 28,
+        "losses": 36,
+        "winRate": 43.75,
+        "avgReturn": -0.12534556514209205,
+        "profitFactor": 0.8270953038377291,
         "maxDrawdown": 16.954688519820646
       },
       "horizon3": {
@@ -10155,17 +10190,17 @@
         "wins": 31,
         "losses": 32,
         "winRate": 49.2063492063492,
-        "avgReturn": -0.2904307096446607,
-        "profitFactor": 0.713436065358875,
+        "avgReturn": -0.2824389484041917,
+        "profitFactor": 0.7191064784363377,
         "maxDrawdown": 27.882895388951074
       },
       "horizon5": {
         "signals": 61,
-        "wins": 27,
-        "losses": 34,
-        "winRate": 44.26229508196721,
-        "avgReturn": -0.35079253359664586,
-        "profitFactor": 0.6901093929137547,
+        "wins": 26,
+        "losses": 35,
+        "winRate": 42.62295081967213,
+        "avgReturn": -0.36857013785736825,
+        "profitFactor": 0.6744046328368801,
         "maxDrawdown": 34.491371141887406
       },
       "last20Signals": [
@@ -10422,12 +10457,12 @@
           "score": -4,
           "rsi": 58.85979761501712,
           "entry": 389,
-          "exit": 387.29998779296875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.4389393908114325,
-          "favorablePct": 1.1571999345445283,
+          "returnPct": null,
+          "favorablePct": 1.7791699570342434,
           "adversePct": 0,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -10439,11 +10474,11 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 67,
-        "wins": 29,
-        "losses": 38,
-        "winRate": 43.28358208955223,
-        "avgReturn": -0.27117958793678004,
-        "profitFactor": 0.7300873861130117,
+        "wins": 28,
+        "losses": 39,
+        "winRate": 41.7910447761194,
+        "avgReturn": -0.2733940857492231,
+        "profitFactor": 0.7278832346222922,
         "maxDrawdown": 29.259142027575823
       },
       "horizon3": {
@@ -10451,17 +10486,17 @@
         "wins": 29,
         "losses": 36,
         "winRate": 44.61538461538462,
-        "avgReturn": -0.553622993677719,
-        "profitFactor": 0.6528794407771684,
+        "avgReturn": -0.5420198469253336,
+        "profitFactor": 0.6576640459155472,
         "maxDrawdown": 41.32460451506896
       },
       "horizon5": {
         "signals": 63,
-        "wins": 26,
-        "losses": 37,
-        "winRate": 41.269841269841265,
-        "avgReturn": -1.5026098604843927,
-        "profitFactor": 0.3858519102124895,
+        "wins": 25,
+        "losses": 38,
+        "winRate": 39.682539682539684,
+        "avgReturn": -1.5393093959530657,
+        "profitFactor": 0.3708520421849307,
         "maxDrawdown": 68.58678208014449
       },
       "last20Signals": [
@@ -10718,12 +10753,12 @@
           "score": -6,
           "rsi": 45.850623457501435,
           "entry": 162,
-          "exit": 161.75999450683594,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.14837135343368502,
+          "returnPct": null,
           "favorablePct": 1.4084507042253502,
           "adversePct": -0.7960826867503323,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -10747,18 +10782,18 @@
         "wins": 20,
         "losses": 37,
         "winRate": 35.08771929824561,
-        "avgReturn": -0.3928627723451542,
-        "profitFactor": 0.6841540583630286,
-        "maxDrawdown": 26.50653114264544
+        "avgReturn": -0.37612907035711013,
+        "profitFactor": 0.6934836509969542,
+        "maxDrawdown": 25.798784355692245
       },
       "horizon5": {
         "signals": 55,
         "wins": 19,
         "losses": 36,
         "winRate": 34.54545454545455,
-        "avgReturn": -0.5632825657948765,
-        "profitFactor": 0.6484145223097382,
-        "maxDrawdown": 32.904325229724925
+        "avgReturn": -2.345707932635827,
+        "profitFactor": 0.30693584795226836,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -11031,30 +11066,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 59,
-        "wins": 30,
-        "losses": 29,
-        "winRate": 50.847457627118644,
-        "avgReturn": -0.2048706912258946,
-        "profitFactor": 0.7859419702811143,
-        "maxDrawdown": 24.39521505142799
+        "wins": 29,
+        "losses": 30,
+        "winRate": 49.152542372881356,
+        "avgReturn": -1.9179356196133106,
+        "profitFactor": 0.27679527029550755,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 57,
         "wins": 26,
         "losses": 31,
         "winRate": 45.614035087719294,
-        "avgReturn": -0.06241286233810765,
-        "profitFactor": 0.9459135328166838,
-        "maxDrawdown": 31.68850113043166
+        "avgReturn": -0.004480551021048665,
+        "profitFactor": 0.9959119570525893,
+        "maxDrawdown": 29.355727104651525
       },
       "horizon5": {
         "signals": 55,
-        "wins": 28,
-        "losses": 27,
-        "winRate": 50.90909090909091,
-        "avgReturn": -0.037121520873579596,
-        "profitFactor": 0.9745666674763178,
-        "maxDrawdown": 41.50787934579051
+        "wins": 27,
+        "losses": 28,
+        "winRate": 49.09090909090909,
+        "avgReturn": -1.8665194197461323,
+        "profitFactor": 0.4305474646558288,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -11310,12 +11345,12 @@
           "score": 6,
           "rsi": 57.81501649502867,
           "entry": 919.8499755859375,
-          "exit": 929.7000122070312,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 1.0708307748575452,
+          "returnPct": -100,
           "favorablePct": 1.5980880140446185,
           "adversePct": -0.934932414436318,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -11327,30 +11362,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 68,
-        "wins": 37,
-        "losses": 31,
-        "winRate": 54.41176470588235,
-        "avgReturn": 0.32628012576605026,
-        "profitFactor": 1.7411932660375389,
-        "maxDrawdown": 7.113345675339378
+        "wins": 36,
+        "losses": 32,
+        "winRate": 52.94117647058824,
+        "avgReturn": -1.1919830398493232,
+        "profitFactor": 0.3761855696078679,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 66,
-        "wins": 41,
-        "losses": 25,
-        "winRate": 62.121212121212125,
-        "avgReturn": 0.7039521949165278,
-        "profitFactor": 2.507412671676244,
-        "maxDrawdown": 7.651712933495225
+        "wins": 40,
+        "losses": 26,
+        "winRate": 60.60606060606061,
+        "avgReturn": -0.934006629182688,
+        "profitFactor": 0.5287900047946724,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 64,
-        "wins": 42,
-        "losses": 22,
-        "winRate": 65.625,
-        "avgReturn": 0.8484828800023667,
-        "profitFactor": 2.5308425140390445,
-        "maxDrawdown": 10.241605235283505
+        "wins": 41,
+        "losses": 23,
+        "winRate": 64.0625,
+        "avgReturn": -0.8316246681864292,
+        "profitFactor": 0.6071235502812453,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -11606,12 +11641,12 @@
           "score": 8,
           "rsi": 66.13301462739969,
           "entry": 2005,
-          "exit": 2070,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 3.2418952618453956,
-          "favorablePct": 3.4314238817019893,
+          "returnPct": -100,
+          "favorablePct": 3.9551146547693206,
           "adversePct": -1.3715710723191998,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -11623,30 +11658,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 69,
-        "wins": 42,
-        "losses": 27,
-        "winRate": 60.86956521739131,
-        "avgReturn": 0.3185428322274795,
-        "profitFactor": 1.7955536583746348,
-        "maxDrawdown": 9.254636595189318
+        "wins": 41,
+        "losses": 28,
+        "winRate": 59.42028985507246,
+        "avgReturn": -1.1395039528237978,
+        "profitFactor": 0.3839451296338709,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 67,
-        "wins": 43,
-        "losses": 24,
-        "winRate": 64.17910447761194,
-        "avgReturn": 0.585148567783237,
-        "profitFactor": 2.1475501102472667,
-        "maxDrawdown": 13.615745164752843
+        "wins": 42,
+        "losses": 25,
+        "winRate": 62.68656716417911,
+        "avgReturn": -0.9541941022649271,
+        "profitFactor": 0.523486306103684,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 65,
-        "wins": 46,
-        "losses": 19,
-        "winRate": 70.76923076923077,
-        "avgReturn": 0.8964412014374642,
-        "profitFactor": 2.5585382843137707,
-        "maxDrawdown": 17.12727316686682
+        "wins": 45,
+        "losses": 20,
+        "winRate": 69.23076923076923,
+        "avgReturn": -0.6689409049427243,
+        "profitFactor": 0.6835127153649542,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -11902,12 +11937,12 @@
           "score": 8,
           "rsi": 77.50758919820098,
           "entry": 1520.0999755859375,
-          "exit": 1529.300048828125,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.6052281685381411,
+          "returnPct": -100,
           "favorablePct": 1.0328316225474365,
           "adversePct": -1.3946418993726506,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -11931,8 +11966,8 @@
         "wins": 38,
         "losses": 27,
         "winRate": 58.46153846153847,
-        "avgReturn": -1.1245938808883442,
-        "profitFactor": 0.5191709103780852,
+        "avgReturn": -1.145535928576185,
+        "profitFactor": 0.5145635395064242,
         "maxDrawdown": 100
       },
       "horizon5": {
@@ -11940,8 +11975,8 @@
         "wins": 39,
         "losses": 24,
         "winRate": 61.904761904761905,
-        "avgReturn": -0.7868990335478633,
-        "profitFactor": 0.6846291132838678,
+        "avgReturn": -0.7667402196359007,
+        "profitFactor": 0.6902054106159848,
         "maxDrawdown": 100
       },
       "last20Signals": [
@@ -12215,30 +12250,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 68,
-        "wins": 41,
-        "losses": 27,
-        "winRate": 60.29411764705882,
-        "avgReturn": 0.2778595078190552,
-        "profitFactor": 1.505548491771148,
-        "maxDrawdown": 8.89329975376903
+        "wins": 40,
+        "losses": 28,
+        "winRate": 58.82352941176471,
+        "avgReturn": -1.2015522146479647,
+        "profitFactor": 0.4052334519509035,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 66,
-        "wins": 40,
-        "losses": 26,
-        "winRate": 60.60606060606061,
-        "avgReturn": 0.46780652081968,
-        "profitFactor": 1.556820023893883,
-        "maxDrawdown": 16.860031196433113
+        "wins": 39,
+        "losses": 27,
+        "winRate": 59.09090909090909,
+        "avgReturn": -1.0840032596678946,
+        "profitFactor": 0.5397582580821585,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 64,
-        "wins": 39,
-        "losses": 25,
-        "winRate": 60.9375,
-        "avgReturn": 0.8265537609788456,
-        "profitFactor": 1.9343385879401087,
-        "maxDrawdown": 28.05708554779256
+        "wins": 38,
+        "losses": 26,
+        "winRate": 59.375,
+        "avgReturn": -0.8106153994463201,
+        "profitFactor": 0.6687499563098214,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -12494,12 +12529,12 @@
           "score": 8,
           "rsi": 72.033884357756,
           "entry": 425,
-          "exit": 427.54998779296875,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.5999971277573568,
+          "returnPct": -100,
           "favorablePct": 0.7999985638786677,
           "adversePct": -1.4823500689338243,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -12529,12 +12564,12 @@
       },
       "horizon5": {
         "signals": 58,
-        "wins": 17,
-        "losses": 41,
-        "winRate": 29.310344827586203,
-        "avgReturn": -2.6808539225010333,
-        "profitFactor": 0.1570907184651611,
-        "maxDrawdown": 80.58386931920649
+        "wins": 16,
+        "losses": 42,
+        "winRate": 27.586206896551722,
+        "avgReturn": -4.435271110799752,
+        "profitFactor": 0.09569440028534025,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -12807,30 +12842,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 60,
-        "wins": 27,
-        "losses": 33,
-        "winRate": 45,
-        "avgReturn": -0.24317651998589115,
-        "profitFactor": 0.7592000765022404,
-        "maxDrawdown": 26.635039334206805
+        "wins": 26,
+        "losses": 34,
+        "winRate": 43.333333333333336,
+        "avgReturn": -1.9168141510703307,
+        "profitFactor": 0.28384525097252594,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 58,
-        "wins": 24,
-        "losses": 34,
-        "winRate": 41.37931034482759,
-        "avgReturn": -0.9322002616082511,
-        "profitFactor": 0.4952940859946325,
-        "maxDrawdown": 55.84165336757623
+        "wins": 23,
+        "losses": 35,
+        "winRate": 39.6551724137931,
+        "avgReturn": -2.672410397812311,
+        "profitFactor": 0.2516676931373448,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 56,
-        "wins": 19,
-        "losses": 37,
-        "winRate": 33.92857142857143,
-        "avgReturn": -1.629085901200433,
-        "profitFactor": 0.3499546525409422,
-        "maxDrawdown": 70.1327574240135
+        "wins": 18,
+        "losses": 38,
+        "winRate": 32.142857142857146,
+        "avgReturn": -3.4253723181262523,
+        "profitFactor": 0.20188452216889655,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -13086,12 +13121,12 @@
           "score": 8,
           "rsi": 87.50132727169638,
           "entry": 5499,
-          "exit": 5522,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.41825786506637375,
+          "returnPct": -100,
           "favorablePct": 1.236588470631017,
           "adversePct": -1.9003455173667971,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -13103,30 +13138,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 71,
-        "wins": 43,
-        "losses": 28,
-        "winRate": 60.56338028169014,
-        "avgReturn": 0.2902283648734226,
-        "profitFactor": 1.3936017312308968,
-        "maxDrawdown": 27.454226508675504
+        "wins": 42,
+        "losses": 29,
+        "winRate": 59.154929577464785,
+        "avgReturn": -1.1183979137714046,
+        "profitFactor": 0.4788007122310284,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 69,
-        "wins": 34,
-        "losses": 35,
-        "winRate": 49.275362318840585,
-        "avgReturn": 0.1369650374498425,
-        "profitFactor": 1.1080397279499046,
-        "maxDrawdown": 47.54834690645881
+        "wins": 33,
+        "losses": 36,
+        "winRate": 47.82608695652174,
+        "avgReturn": -1.3457693155262322,
+        "profitFactor": 0.5046862626083457,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 67,
-        "wins": 33,
-        "losses": 34,
-        "winRate": 49.25373134328358,
-        "avgReturn": 0.13128386833313418,
-        "profitFactor": 1.0848141637974689,
-        "maxDrawdown": 58.23353876188474
+        "wins": 32,
+        "losses": 35,
+        "winRate": 47.76119402985074,
+        "avgReturn": -1.3633030763180247,
+        "profitFactor": 0.5516095851069917,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -13382,12 +13417,12 @@
           "score": 6,
           "rsi": 52.79961676106743,
           "entry": 802,
-          "exit": 802.0999755859375,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.012465783782733553,
+          "returnPct": -100,
           "favorablePct": 1.3092269326683281,
           "adversePct": -1.0910224438902771,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -13399,30 +13434,30 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 68,
-        "wins": 32,
-        "losses": 36,
-        "winRate": 47.05882352941176,
-        "avgReturn": 0.16911646135386998,
-        "profitFactor": 1.2272029536686095,
-        "maxDrawdown": 14.82752326934936
+        "wins": 31,
+        "losses": 37,
+        "winRate": 45.588235294117645,
+        "avgReturn": -1.32107755059248,
+        "profitFactor": 0.4035576568098669,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 66,
-        "wins": 33,
-        "losses": 33,
-        "winRate": 50,
-        "avgReturn": -0.053713494642356384,
-        "profitFactor": 0.9602199433934001,
-        "maxDrawdown": 42.01933959398069
+        "wins": 32,
+        "losses": 34,
+        "winRate": 48.484848484848484,
+        "avgReturn": -1.6254236918785,
+        "profitFactor": 0.43274374100573004,
+        "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 64,
-        "wins": 37,
-        "losses": 27,
-        "winRate": 57.8125,
-        "avgReturn": -0.09499459752782274,
-        "profitFactor": 0.9430453488448425,
-        "maxDrawdown": 52.851086230818645
+        "wins": 36,
+        "losses": 28,
+        "winRate": 56.25,
+        "avgReturn": -1.7017793568861115,
+        "profitFactor": 0.4731983781137626,
+        "maxDrawdown": 100
       },
       "last20Signals": [
         {
@@ -13678,12 +13713,12 @@
           "score": 8,
           "rsi": 59.38461538461538,
           "entry": 9488.5,
-          "exit": 9615,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 1.3331928123518022,
+          "returnPct": -100,
           "favorablePct": 1.6493650208146748,
           "adversePct": -0.39521526057859635,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -13695,29 +13730,29 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 67,
-        "wins": 36,
-        "losses": 31,
-        "winRate": 53.73134328358209,
-        "avgReturn": -0.8941099076295445,
-        "profitFactor": 0.6113498484562165,
+        "wins": 37,
+        "losses": 30,
+        "winRate": 55.223880597014926,
+        "avgReturn": -0.8741064040188509,
+        "profitFactor": 0.6200449368825534,
         "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 65,
-        "wins": 39,
-        "losses": 26,
-        "winRate": 60,
-        "avgReturn": -0.7476686644680949,
-        "profitFactor": 0.7604634629479062,
-        "maxDrawdown": 100
+        "wins": 40,
+        "losses": 25,
+        "winRate": 61.53846153846154,
+        "avgReturn": 0.8221491748332798,
+        "profitFactor": 1.519409972143041,
+        "maxDrawdown": 37.202821995498645
       },
       "horizon5": {
         "signals": 64,
         "wins": 39,
         "losses": 25,
         "winRate": 60.9375,
-        "avgReturn": -0.4506851197139017,
-        "profitFactor": 0.8800280780037282,
+        "avgReturn": -0.5135080909930674,
+        "profitFactor": 0.8633046667345418,
         "maxDrawdown": 100
       },
       "last20Signals": [
@@ -13961,24 +13996,24 @@
           "score": 4,
           "rsi": 50.19676980468202,
           "entry": 1081.9000244140625,
-          "exit": 0,
+          "exit": 1096.4000244140625,
           "horizon": 1,
-          "returnPct": -100,
-          "favorablePct": 1.9502703678526023,
-          "adversePct": -100,
-          "win": false
+          "returnPct": 1.3402347419164684,
+          "favorablePct": 2.5787987600030426,
+          "adversePct": -0.027733507843064054,
+          "win": true
         },
         {
           "date": "2026-12-15",
           "direction": "BULLISH",
           "score": 6,
           "rsi": 51.02128660275226,
-          "entry": 0,
-          "exit": 1121.0999755859375,
+          "entry": 1104,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": null,
-          "favorablePct": 0,
-          "adversePct": 0,
+          "returnPct": -100,
+          "favorablePct": 2.309782608695654,
+          "adversePct": -2.028987718665076,
           "win": false
         }
       ],
@@ -13994,9 +14029,9 @@
         "wins": 29,
         "losses": 31,
         "winRate": 48.333333333333336,
-        "avgReturn": -1.7318816711054419,
-        "profitFactor": 0.26702592814650983,
-        "maxDrawdown": 100
+        "avgReturn": -0.0780850173087881,
+        "profitFactor": 0.8898687362387766,
+        "maxDrawdown": 20.393816304853296
       },
       "horizon3": {
         "signals": 58,
@@ -14012,9 +14047,9 @@
         "wins": 31,
         "losses": 27,
         "winRate": 53.44827586206896,
-        "avgReturn": -2.024099197887781,
-        "profitFactor": 0.35989388663874067,
-        "maxDrawdown": 100
+        "avgReturn": -0.30470312034899255,
+        "profitFactor": 0.7888016869025741,
+        "maxDrawdown": 40.7791778791709
       },
       "last20Signals": [
         {
@@ -14257,11 +14292,11 @@
           "score": -4,
           "rsi": 40.9028036269133,
           "entry": 1799,
-          "exit": 0,
+          "exit": 1813,
           "horizon": 1,
-          "returnPct": null,
+          "returnPct": -0.7722007722007707,
           "favorablePct": 1.7418872117778372,
-          "adversePct": -0.5252972076306373,
+          "adversePct": -1.2027032852124697,
           "win": false
         },
         {
@@ -14269,12 +14304,12 @@
           "direction": "BEARISH",
           "score": -4,
           "rsi": 42.589917864488406,
-          "entry": 0,
-          "exit": 1816,
+          "entry": 1797.5,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": -100,
-          "favorablePct": 0,
-          "adversePct": -100,
+          "returnPct": null,
+          "favorablePct": 1.2561992700261149,
+          "adversePct": -1.3500892330579606,
           "win": false
         }
       ],
@@ -14287,12 +14322,12 @@
       "lastDate": "2026-12-16",
       "horizon1": {
         "signals": 61,
-        "wins": 28,
-        "losses": 33,
-        "winRate": 45.90163934426229,
-        "avgReturn": -0.4368011911944814,
-        "profitFactor": 0.6283751805408515,
-        "maxDrawdown": 32.84092668213866
+        "wins": 27,
+        "losses": 34,
+        "winRate": 44.26229508196721,
+        "avgReturn": -2.077762528307411,
+        "profitFactor": 0.26182434797798537,
+        "maxDrawdown": 100
       },
       "horizon3": {
         "signals": 59,
@@ -14566,12 +14601,12 @@
           "score": 8,
           "rsi": 61.20017339717989,
           "entry": 608.2999877929688,
-          "exit": 608.9000244140625,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": 0.09864156388870171,
+          "returnPct": -100,
           "favorablePct": 1.3809016246308703,
           "adversePct": -1.6603609713329415,
-          "win": true
+          "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
@@ -14586,8 +14621,8 @@
         "wins": 44,
         "losses": 22,
         "winRate": 66.66666666666666,
-        "avgReturn": -1.0474919507916354,
-        "profitFactor": 0.48397963425595747,
+        "avgReturn": -1.0608770813990522,
+        "profitFactor": 0.4808092523741817,
         "maxDrawdown": 100
       },
       "horizon3": {
@@ -14595,17 +14630,17 @@
         "wins": 42,
         "losses": 22,
         "winRate": 65.625,
-        "avgReturn": -0.657219556670929,
-        "profitFactor": 0.7167072958026037,
+        "avgReturn": -0.6796887846667848,
+        "profitFactor": 0.7070219961252526,
         "maxDrawdown": 100
       },
       "horizon5": {
         "signals": 62,
-        "wins": 39,
-        "losses": 23,
-        "winRate": 62.903225806451616,
-        "avgReturn": -0.4569199513174493,
-        "profitFactor": 0.8182399886166278,
+        "wins": 40,
+        "losses": 22,
+        "winRate": 64.51612903225806,
+        "avgReturn": -0.43316092281537616,
+        "profitFactor": 0.8268268290833672,
         "maxDrawdown": 100
       },
       "last20Signals": [
@@ -14849,11 +14884,11 @@
           "score": 6,
           "rsi": 48.29623832035524,
           "entry": 1154.5999755859375,
-          "exit": 0,
+          "exit": 1144.4000244140625,
           "horizon": 1,
-          "returnPct": -100,
+          "returnPct": -0.8834186200895044,
           "favorablePct": 1.0046748511362669,
-          "adversePct": -100,
+          "adversePct": -1.212541165427905,
           "win": false
         },
         {
@@ -14861,31 +14896,27 @@
           "direction": "BULLISH",
           "score": 4,
           "rsi": 52.04196580113764,
-          "entry": 0,
-          "exit": 1147.9000244140625,
+          "entry": 1155.5,
+          "exit": 0,
           "horizon": 1,
-          "returnPct": null,
-          "favorablePct": 0,
-          "adversePct": 0,
+          "returnPct": -100,
+          "favorablePct": 0.8221549112938042,
+          "adversePct": -1.1250540891388994,
           "win": false
         }
       ],
       "method": "Pre-session daily feature vector; entry at session open; no lookahead; underlying direction only."
     }
   ],
-  "errors": [
-    {
-      "error": "HTTP 522"
-    }
-  ],
+  "errors": [],
   "aggregate": {
     "horizon1": {
-      "signals": 992,
-      "wins": 510,
-      "losses": 482,
-      "winRate": 51.41129032258065,
-      "avgReturn": -0.5709881141199835,
-      "profitFactor": 0.6030521297443676,
+      "signals": 990,
+      "wins": 493,
+      "losses": 497,
+      "winRate": 49.7979797979798,
+      "avgReturn": -2.9983424334484323,
+      "profitFactor": 0.22050332619065496,
       "maxDrawdown": 100
     },
     "note": "Aggregate is descriptive only; per-instrument reports contain the full test. Invalid incomplete-horizon rows are excluded."
